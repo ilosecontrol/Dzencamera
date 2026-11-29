@@ -460,25 +460,20 @@ footer{padding-bottom:48px}
 @media (max-width:760px){.cr-case{grid-template-columns:1fr}.cr-ph{grid-template-rows:none;grid-template-columns:1fr 1fr}.cr-ph img{min-height:0;aspect-ratio:3/2}.cr-tx{padding:22px}}
 @media (prefers-reduced-motion:reduce){.cr-tx .tag i{animation:none}.sc-g .m,.sc-g .ok,.sc-r .ar,.sc-r .dt{opacity:1}.sc-r .cv{stroke-dashoffset:0}}
 
-/* ===== case aftermovie ===== */
-.cr-case.has-am{grid-template-columns:276px minmax(0,1.1fr) minmax(0,1fr)}
-@media (min-width:901px){.cr-am{align-items:stretch}.cr-am .player{aspect-ratio:auto;height:100%;min-height:460px}}
-.cr-am{background:#000;display:flex;align-items:center}
-.cr-am .player{width:100%;margin:0;border:0;border-radius:0}
-.cr-am .player:hover{transform:none}
-.cr-am .player .top{left:38px;right:38px}
-@media (max-width:900px){
-  .cr-case.has-am{grid-template-columns:220px minmax(0,1fr)}
-  .cr-am .player .top{left:30px;right:30px;font-size:10px}
-  .cr-case.has-am .cr-gal{grid-row:1;grid-column:1/-1;aspect-ratio:3/2;min-height:0}
-  .cr-case.has-am .cr-am{grid-row:2;grid-column:1}
-  .cr-case.has-am .cr-tx{grid-row:2;grid-column:2}
-}
-@media (max-width:560px){
-  .cr-case.has-am{grid-template-columns:minmax(0,1fr)}
-  .cr-case.has-am .cr-tx{grid-row:2;grid-column:1}
-  .cr-case.has-am .cr-am{grid-row:3;grid-column:1;background:none;padding:0 22px 24px;display:block}
-  .cr-am .player{max-width:280px;margin:0 auto;border:1px solid var(--line);border-radius:20px}
+/* ===== case section ===== */
+.cs .cs-card{margin-top:0;grid-template-columns:minmax(0,1fr) 300px}
+.cs .cr-tx{padding:34px 36px}
+.cs .cr-tx h3{font-size:clamp(22px,2.6vw,28px)}
+.cs-am{background:#000}
+.cs-am .player{width:100%;margin:0;border:0;border-radius:0}
+.cs-am .player:hover{transform:none}
+.cs-gal{margin-top:22px;border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.cs .cr-gal{aspect-ratio:3/2;min-height:0}
+@media (max-width:760px){
+  .cs .cs-card{grid-template-columns:minmax(0,1fr)}
+  .cs .cr-tx{padding:22px}
+  .cs-am{background:none;padding:0 22px 24px}
+  .cs-am .player{max-width:300px;margin:0 auto;border:1px solid var(--line);border-radius:20px}
 }
 /* ===== case gallery ===== */
 .cr-gal{position:relative;background:#000;overflow:hidden;min-height:100%}
@@ -618,9 +613,24 @@ footer{padding-bottom:48px}
   </div>
 </section>
 
+<section id="case" class="cs">
+  <span class="kicker mono"><span class="rec"><i></i>02</span> · Кейс</span>
+  <div class="cr-case cs-card">
+    <div class="cr-tx">
+      <span class="tag mono"><i></i>Кейс · 18.11.2026</span>
+      <h3>Ночь запуска GTA 6 в&nbsp;<a href="https://www.instagram.com/arenapro.ar/" target="_blank" rel="noopener">Arena&nbsp;Pro</a></h3>
+      <div class="cr-num"><b>~150</b><span>гостей: блогеры, стримеры, музыканты и&nbsp;создатели контента</span></div>
+      <p>Вместе с&nbsp;Arena Pro провели Noche&nbsp;Cero: встретили в&nbsp;Буэнос-Айресе полночь выхода GTA 6, со&nbsp;стримом и&nbsp;челленджами до&nbsp;утра. Мы&nbsp;пригласили авторов, вели с&nbsp;ними всю коммуникацию и&nbsp;снимали событие. <a href="https://www.instagram.com/dzencamera.studio/reel/Df72eIEBlYF/" target="_blank" rel="noopener">Смотреть бэкстейдж&nbsp;→</a></p>
+      <p class="credit">Фото: Андрей Виноградов</p>
+    </div>
+    <div class="cs-am"><a class="player" href="https://youtube.com/shorts/nWCZha9JZYM" target="_blank" rel="noopener" data-yt="nWCZha9JZYM" aria-label="Смотреть афтермуви Noche Cero"><img src="https://i.ytimg.com/vi/nWCZha9JZYM/oar2.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/nWCZha9JZYM/hqdefault.jpg'" alt="" loading="lazy"><span class="pv tl"></span><span class="pv tr"></span><span class="pv bl"></span><span class="pv br"></span><span class="top mono"><span class="rec"><i></i><b>REC</b></span><span>Афтермуви</span></span><span class="play"></span></a></div>
+  </div>
+  <div class="cs-gal"><div class="cr-gal" data-gal role="region" aria-roledescription="carousel" aria-label="Фото с ивента" tabindex="0"><div class="cr-track"><figure><img src="case/01.webp" alt="Баннер Noche Cero в Arena Pro" width="1500" height="1000" decoding="async"></figure><figure><img src="case/02.webp" alt="Площадка для стрима: свет, пульт и экран с отсчетом до запуска" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/03.webp" alt="Команда Dzencamera за пультом трансляции" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/04.webp" alt="Монитор камеры во время эфира" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/05.webp" alt="Блогеры на стриме" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/06.webp" alt="Гости вечера" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/07.webp" alt="Гости у фотозоны" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/08.webp" alt="Диджей-сет" width="1500" height="1000" loading="lazy" decoding="async"></figure></div><button type="button" class="cr-nav prev" aria-label="Предыдущее фото"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="cr-nav next" aria-label="Следующее фото"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><span class="cr-cnt mono">01 / 08</span><div class="cr-dots"></div></div></div>
+</section>
+
 <div class="mq" aria-hidden="true"><div class="mq-track"><div class="mq-row"><span>Гастрономия</span><i>●</i><span>Клиники</span><i>●</i><span>Красота</span><i>●</i><span>Товар и&nbsp;e-commerce</span><i>●</i><span>Недвижимость</span><i>●</i><span>Образование</span><i>●</i><span>Блогеры</span><i>●</i><span>Клипы</span><i>●</i><span>Мероприятия</span><i>●</i><span>Трансляции</span><i>●</i></div><div class="mq-row"><span>Гастрономия</span><i>●</i><span>Клиники</span><i>●</i><span>Красота</span><i>●</i><span>Товар и&nbsp;e-commerce</span><i>●</i><span>Недвижимость</span><i>●</i><span>Образование</span><i>●</i><span>Блогеры</span><i>●</i><span>Клипы</span><i>●</i><span>Мероприятия</span><i>●</i><span>Трансляции</span><i>●</i></div></div></div>
 <section>
-  <span class="kicker mono"><span class="rec"><i></i>02</span> · Форматы</span>
+  <span class="kicker mono"><span class="rec"><i></i>03</span> · Форматы</span>
   <h2>Снимаем и&nbsp;другие задачи</h2>
   <div class="formats">
     <div class="fmt"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" stroke-width="1.4"/><path d="M10.2 6.5h3.6v3.7h3.7v3.6h-3.7v3.7h-3.6v-3.7H6.5v-3.6h3.7z" fill="#FF3131" stroke="none"/></svg></div><span>Клиники и&nbsp;эстетическая медицина</span></div>
@@ -643,7 +653,7 @@ footer{padding-bottom:48px}
 </section>
 
 <section id="creators" class="cr">
-  <span class="kicker mono"><span class="rec"><i></i>03</span> · Блогеры</span>
+  <span class="kicker mono"><span class="rec"><i></i>04</span> · Блогеры</span>
   <h2>Блогеры и&nbsp;инфлюенсеры</h2>
   <p class="cr-lead">Подбираем авторов и&nbsp;создателей контента под&nbsp;вашу задачу, договариваемся, снимаем и&nbsp;выпускаем интеграцию. Вся коммуникация с&nbsp;блогерами и&nbsp;контроль выхода контента на&nbsp;нашей стороне.</p>
   <div class="pillars">
@@ -669,21 +679,10 @@ footer{padding-bottom:48px}
     </div>
   </div>
   <ul class="chips"><li>Интеграции в&nbsp;контент автора</li><li>Блогеры на&nbsp;вашем событии</li><li>Контент-день с&nbsp;несколькими авторами</li><li>Амбассадоры на&nbsp;долгий срок</li></ul>
-  <div class="cr-case has-am">
-    <div class="cr-am"><a class="player" href="https://youtube.com/shorts/nWCZha9JZYM" target="_blank" rel="noopener" data-yt="nWCZha9JZYM" aria-label="Смотреть афтермуви Noche Cero"><img src="https://i.ytimg.com/vi/nWCZha9JZYM/oar2.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/nWCZha9JZYM/hqdefault.jpg'" alt="" loading="lazy"><span class="pv tl"></span><span class="pv tr"></span><span class="pv bl"></span><span class="pv br"></span><span class="top mono"><span class="rec"><i></i><b>REC</b></span><span>Афтермуви</span></span><span class="play"></span></a></div>
-    <div class="cr-gal" data-gal role="region" aria-roledescription="carousel" aria-label="Фото с ивента" tabindex="0"><div class="cr-track"><figure><img src="case/01.webp" alt="Баннер Noche Cero в Arena Pro" width="1500" height="1000" decoding="async"></figure><figure><img src="case/02.webp" alt="Площадка для стрима: свет, пульт и экран с отсчетом до запуска" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/03.webp" alt="Команда Dzencamera за пультом трансляции" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/04.webp" alt="Монитор камеры во время эфира" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/05.webp" alt="Блогеры на стриме" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/06.webp" alt="Гости вечера" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/07.webp" alt="Гости у фотозоны" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/08.webp" alt="Диджей-сет" width="1500" height="1000" loading="lazy" decoding="async"></figure></div><button type="button" class="cr-nav prev" aria-label="Предыдущее фото"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="cr-nav next" aria-label="Следующее фото"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><span class="cr-cnt mono">01 / 08</span><div class="cr-dots"></div></div>
-    <div class="cr-tx">
-      <span class="tag mono"><i></i>Кейс · 18.11.2026</span>
-      <h3>Ночь запуска GTA 6 в&nbsp;<a href="https://www.instagram.com/arenapro.ar/" target="_blank" rel="noopener">Arena&nbsp;Pro</a></h3>
-      <div class="cr-num"><b>~150</b><span>гостей: блогеры, стримеры, музыканты и&nbsp;создатели контента</span></div>
-      <p>Вместе с&nbsp;Arena Pro провели Noche&nbsp;Cero: встретили в&nbsp;Буэнос-Айресе полночь выхода GTA 6, со&nbsp;стримом и&nbsp;челленджами до&nbsp;утра. Мы&nbsp;пригласили авторов, вели с&nbsp;ними всю коммуникацию и&nbsp;снимали событие. <a href="https://www.instagram.com/dzencamera.studio/reel/Df72eIEBlYF/" target="_blank" rel="noopener">Смотреть бэкстейдж&nbsp;→</a></p>
-      <p class="credit">Фото: Андрей Виноградов</p>
-    </div>
-  </div>
 </section>
 
 <section>
-  <span class="kicker mono"><span class="rec"><i></i>04</span> · Подход</span>
+  <span class="kicker mono"><span class="rec"><i></i>05</span> · Подход</span>
   <h2>Из&nbsp;чего состоит наша работа</h2>
   <div class="pillars">
     <div class="pl">
@@ -710,7 +709,7 @@ footer{padding-bottom:48px}
 </section>
 
 <section>
-  <span class="kicker mono"><span class="rec"><i></i>05</span> · Процесс</span>
+  <span class="kicker mono"><span class="rec"><i></i>06</span> · Процесс</span>
   <h2>Как идет работа</h2>
   <div class="tl-wrap"><div class="tl-line" aria-hidden="true"><i class="tl-fill"></i><i class="tl-head"></i></div><ol class="steps tl">
     <li><span class="tcode mono">Сцена 01</span><div><h3>Бриф</h3><p>Мы&nbsp;предложим вам анкету, которую нужно заполнить. В&nbsp;ней собираем вводные: продукт, аудитория, повод для&nbsp;съемки и&nbsp;задача, которую нужно закрыть.</p></div></li>

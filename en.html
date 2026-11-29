@@ -460,25 +460,20 @@ footer{padding-bottom:48px}
 @media (max-width:760px){.cr-case{grid-template-columns:1fr}.cr-ph{grid-template-rows:none;grid-template-columns:1fr 1fr}.cr-ph img{min-height:0;aspect-ratio:3/2}.cr-tx{padding:22px}}
 @media (prefers-reduced-motion:reduce){.cr-tx .tag i{animation:none}.sc-g .m,.sc-g .ok,.sc-r .ar,.sc-r .dt{opacity:1}.sc-r .cv{stroke-dashoffset:0}}
 
-/* ===== case aftermovie ===== */
-.cr-case.has-am{grid-template-columns:276px minmax(0,1.1fr) minmax(0,1fr)}
-@media (min-width:901px){.cr-am{align-items:stretch}.cr-am .player{aspect-ratio:auto;height:100%;min-height:460px}}
-.cr-am{background:#000;display:flex;align-items:center}
-.cr-am .player{width:100%;margin:0;border:0;border-radius:0}
-.cr-am .player:hover{transform:none}
-.cr-am .player .top{left:38px;right:38px}
-@media (max-width:900px){
-  .cr-case.has-am{grid-template-columns:220px minmax(0,1fr)}
-  .cr-am .player .top{left:30px;right:30px;font-size:10px}
-  .cr-case.has-am .cr-gal{grid-row:1;grid-column:1/-1;aspect-ratio:3/2;min-height:0}
-  .cr-case.has-am .cr-am{grid-row:2;grid-column:1}
-  .cr-case.has-am .cr-tx{grid-row:2;grid-column:2}
-}
-@media (max-width:560px){
-  .cr-case.has-am{grid-template-columns:minmax(0,1fr)}
-  .cr-case.has-am .cr-tx{grid-row:2;grid-column:1}
-  .cr-case.has-am .cr-am{grid-row:3;grid-column:1;background:none;padding:0 22px 24px;display:block}
-  .cr-am .player{max-width:280px;margin:0 auto;border:1px solid var(--line);border-radius:20px}
+/* ===== case section ===== */
+.cs .cs-card{margin-top:0;grid-template-columns:minmax(0,1fr) 300px}
+.cs .cr-tx{padding:34px 36px}
+.cs .cr-tx h3{font-size:clamp(22px,2.6vw,28px)}
+.cs-am{background:#000}
+.cs-am .player{width:100%;margin:0;border:0;border-radius:0}
+.cs-am .player:hover{transform:none}
+.cs-gal{margin-top:22px;border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.cs .cr-gal{aspect-ratio:3/2;min-height:0}
+@media (max-width:760px){
+  .cs .cs-card{grid-template-columns:minmax(0,1fr)}
+  .cs .cr-tx{padding:22px}
+  .cs-am{background:none;padding:0 22px 24px}
+  .cs-am .player{max-width:300px;margin:0 auto;border:1px solid var(--line);border-radius:20px}
 }
 /* ===== case gallery ===== */
 .cr-gal{position:relative;background:#000;overflow:hidden;min-height:100%}
@@ -618,9 +613,24 @@ footer{padding-bottom:48px}
   </div>
 </section>
 
+<section id="case" class="cs">
+  <span class="kicker mono"><span class="rec"><i></i>02</span> · Case</span>
+  <div class="cr-case cs-card">
+    <div class="cr-tx">
+      <span class="tag mono"><i></i>Case · 18.11.2026</span>
+      <h3>GTA 6 launch night at <a href="https://www.instagram.com/arenapro.ar/" target="_blank" rel="noopener">Arena&nbsp;Pro</a></h3>
+      <div class="cr-num"><b>~150</b><span>guests: bloggers, streamers, musicians and content creators</span></div>
+      <p>Together with Arena Pro we ran Noche&nbsp;Cero: the midnight launch of GTA 6 in Buenos Aires, with a stream and challenges until morning. We invited the creators, handled all communication with them and filmed the event. <a href="https://www.instagram.com/dzencamera.studio/reel/Df72eIEBlYF/" target="_blank" rel="noopener">Watch the backstage&nbsp;→</a></p>
+      <p class="credit">Photos: Andrey Vinogradov</p>
+    </div>
+    <div class="cs-am"><a class="player" href="https://youtube.com/shorts/nWCZha9JZYM" target="_blank" rel="noopener" data-yt="nWCZha9JZYM" aria-label="Watch the Noche Cero aftermovie"><img src="https://i.ytimg.com/vi/nWCZha9JZYM/oar2.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/nWCZha9JZYM/hqdefault.jpg'" alt="" loading="lazy"><span class="pv tl"></span><span class="pv tr"></span><span class="pv bl"></span><span class="pv br"></span><span class="top mono"><span class="rec"><i></i><b>REC</b></span><span>Aftermovie</span></span><span class="play"></span></a></div>
+  </div>
+  <div class="cs-gal"><div class="cr-gal" data-gal role="region" aria-roledescription="carousel" aria-label="Event photos" tabindex="0"><div class="cr-track"><figure><img src="case/01.webp" alt="Noche Cero banner at Arena Pro" width="1500" height="1000" decoding="async"></figure><figure><img src="case/02.webp" alt="Stream set: lights, switcher and the countdown screen" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/03.webp" alt="Dzencamera crew at the stream switcher" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/04.webp" alt="Camera monitor during the live stream" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/05.webp" alt="Creators on the stream" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/06.webp" alt="Guests of the night" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/07.webp" alt="Guests at the photo wall" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/08.webp" alt="DJ set" width="1500" height="1000" loading="lazy" decoding="async"></figure></div><button type="button" class="cr-nav prev" aria-label="Previous photo"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="cr-nav next" aria-label="Next photo"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><span class="cr-cnt mono">01 / 08</span><div class="cr-dots"></div></div></div>
+</section>
+
 <div class="mq" aria-hidden="true"><div class="mq-track"><div class="mq-row"><span>Food &amp; drinks</span><i>●</i><span>Clinics</span><i>●</i><span>Beauty</span><i>●</i><span>Product &amp; e-commerce</span><i>●</i><span>Real estate</span><i>●</i><span>Education</span><i>●</i><span>Creators</span><i>●</i><span>Music videos</span><i>●</i><span>Events</span><i>●</i><span>Live streaming</span><i>●</i></div><div class="mq-row"><span>Food &amp; drinks</span><i>●</i><span>Clinics</span><i>●</i><span>Beauty</span><i>●</i><span>Product &amp; e-commerce</span><i>●</i><span>Real estate</span><i>●</i><span>Education</span><i>●</i><span>Creators</span><i>●</i><span>Music videos</span><i>●</i><span>Events</span><i>●</i><span>Live streaming</span><i>●</i></div></div></div>
 <section>
-  <span class="kicker mono"><span class="rec"><i></i>02</span> · Formats</span>
+  <span class="kicker mono"><span class="rec"><i></i>03</span> · Formats</span>
   <h2>We also shoot for</h2>
   <div class="formats">
     <div class="fmt"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" stroke-width="1.4"/><path d="M10.2 6.5h3.6v3.7h3.7v3.6h-3.7v3.7h-3.6v-3.7H6.5v-3.6h3.7z" fill="#FF3131" stroke="none"/></svg></div><span>Clinics and aesthetic medicine</span></div>
@@ -643,7 +653,7 @@ footer{padding-bottom:48px}
 </section>
 
 <section id="creators" class="cr">
-  <span class="kicker mono"><span class="rec"><i></i>03</span> · Creators</span>
+  <span class="kicker mono"><span class="rec"><i></i>04</span> · Creators</span>
   <h2>Creators and influencers</h2>
   <p class="cr-lead">We pick creators for your goal, agree on terms, shoot and publish the integration. All communication with creators and control over publishing stay on our side.</p>
   <div class="pillars">
@@ -669,21 +679,10 @@ footer{padding-bottom:48px}
     </div>
   </div>
   <ul class="chips"><li>Integrations in creator content</li><li>Creators at your event</li><li>Content day with several creators</li><li>Long-term ambassadors</li></ul>
-  <div class="cr-case has-am">
-    <div class="cr-am"><a class="player" href="https://youtube.com/shorts/nWCZha9JZYM" target="_blank" rel="noopener" data-yt="nWCZha9JZYM" aria-label="Watch the Noche Cero aftermovie"><img src="https://i.ytimg.com/vi/nWCZha9JZYM/oar2.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/nWCZha9JZYM/hqdefault.jpg'" alt="" loading="lazy"><span class="pv tl"></span><span class="pv tr"></span><span class="pv bl"></span><span class="pv br"></span><span class="top mono"><span class="rec"><i></i><b>REC</b></span><span>Aftermovie</span></span><span class="play"></span></a></div>
-    <div class="cr-gal" data-gal role="region" aria-roledescription="carousel" aria-label="Event photos" tabindex="0"><div class="cr-track"><figure><img src="case/01.webp" alt="Noche Cero banner at Arena Pro" width="1500" height="1000" decoding="async"></figure><figure><img src="case/02.webp" alt="Stream set: lights, switcher and the countdown screen" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/03.webp" alt="Dzencamera crew at the stream switcher" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/04.webp" alt="Camera monitor during the live stream" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/05.webp" alt="Creators on the stream" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/06.webp" alt="Guests of the night" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/07.webp" alt="Guests at the photo wall" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/08.webp" alt="DJ set" width="1500" height="1000" loading="lazy" decoding="async"></figure></div><button type="button" class="cr-nav prev" aria-label="Previous photo"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="cr-nav next" aria-label="Next photo"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><span class="cr-cnt mono">01 / 08</span><div class="cr-dots"></div></div>
-    <div class="cr-tx">
-      <span class="tag mono"><i></i>Case · 18.11.2026</span>
-      <h3>GTA 6 launch night at <a href="https://www.instagram.com/arenapro.ar/" target="_blank" rel="noopener">Arena&nbsp;Pro</a></h3>
-      <div class="cr-num"><b>~150</b><span>guests: bloggers, streamers, musicians and content creators</span></div>
-      <p>Together with Arena Pro we ran Noche&nbsp;Cero: the midnight launch of GTA 6 in Buenos Aires, with a stream and challenges until morning. We invited the creators, handled all communication with them and filmed the event. <a href="https://www.instagram.com/dzencamera.studio/reel/Df72eIEBlYF/" target="_blank" rel="noopener">Watch the backstage&nbsp;→</a></p>
-      <p class="credit">Photos: Andrey Vinogradov</p>
-    </div>
-  </div>
 </section>
 
 <section>
-  <span class="kicker mono"><span class="rec"><i></i>04</span> · Approach</span>
+  <span class="kicker mono"><span class="rec"><i></i>05</span> · Approach</span>
   <h2>What our work is made of</h2>
   <div class="pillars">
     <div class="pl">
@@ -710,7 +709,7 @@ footer{padding-bottom:48px}
 </section>
 
 <section>
-  <span class="kicker mono"><span class="rec"><i></i>05</span> · Process</span>
+  <span class="kicker mono"><span class="rec"><i></i>06</span> · Process</span>
   <h2>How it works</h2>
   <div class="tl-wrap"><div class="tl-line" aria-hidden="true"><i class="tl-fill"></i><i class="tl-head"></i></div><ol class="steps tl">
     <li><span class="tcode mono">Scene 01</span><div><h3>Brief</h3><p>We send you a short questionnaire. It covers the basics: product, audience, reason for the shoot and the task to be solved.</p></div></li>
