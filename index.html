@@ -460,6 +460,26 @@ footer{padding-bottom:48px}
 @media (max-width:760px){.cr-case{grid-template-columns:1fr}.cr-ph{grid-template-rows:none;grid-template-columns:1fr 1fr}.cr-ph img{min-height:0;aspect-ratio:3/2}.cr-tx{padding:22px}}
 @media (prefers-reduced-motion:reduce){.cr-tx .tag i{animation:none}.sc-g .m,.sc-g .ok,.sc-r .ar,.sc-r .dt{opacity:1}.sc-r .cv{stroke-dashoffset:0}}
 
+/* ===== case aftermovie ===== */
+.cr-case.has-am{grid-template-columns:276px minmax(0,1.1fr) minmax(0,1fr)}
+@media (min-width:901px){.cr-am{align-items:stretch}.cr-am .player{aspect-ratio:auto;height:100%;min-height:460px}}
+.cr-am{background:#000;display:flex;align-items:center}
+.cr-am .player{width:100%;margin:0;border:0;border-radius:0}
+.cr-am .player:hover{transform:none}
+.cr-am .player .top{left:38px;right:38px}
+@media (max-width:900px){
+  .cr-case.has-am{grid-template-columns:220px minmax(0,1fr)}
+  .cr-am .player .top{left:30px;right:30px;font-size:10px}
+  .cr-case.has-am .cr-gal{grid-row:1;grid-column:1/-1;aspect-ratio:3/2;min-height:0}
+  .cr-case.has-am .cr-am{grid-row:2;grid-column:1}
+  .cr-case.has-am .cr-tx{grid-row:2;grid-column:2}
+}
+@media (max-width:560px){
+  .cr-case.has-am{grid-template-columns:minmax(0,1fr)}
+  .cr-case.has-am .cr-tx{grid-row:2;grid-column:1}
+  .cr-case.has-am .cr-am{grid-row:3;grid-column:1;background:none;padding:0 22px 24px;display:block}
+  .cr-am .player{max-width:280px;margin:0 auto;border:1px solid var(--line);border-radius:20px}
+}
 /* ===== case gallery ===== */
 .cr-gal{position:relative;background:#000;overflow:hidden;min-height:100%}
 .cr-track{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
@@ -649,7 +669,8 @@ footer{padding-bottom:48px}
     </div>
   </div>
   <ul class="chips"><li>Integraciones en el contenido del creador</li><li>Creadores en tu evento</li><li>Jornada de contenido con varios creadores</li><li>Embajadores a largo plazo</li></ul>
-  <div class="cr-case">
+  <div class="cr-case has-am">
+    <div class="cr-am"><a class="player" href="https://youtube.com/shorts/nWCZha9JZYM" target="_blank" rel="noopener" data-yt="nWCZha9JZYM" aria-label="Ver el aftermovie de Noche Cero"><img src="https://i.ytimg.com/vi/nWCZha9JZYM/oar2.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/nWCZha9JZYM/hqdefault.jpg'" alt="" loading="lazy"><span class="pv tl"></span><span class="pv tr"></span><span class="pv bl"></span><span class="pv br"></span><span class="top mono"><span class="rec"><i></i><b>REC</b></span><span>Aftermovie</span></span><span class="play"></span></a></div>
     <div class="cr-gal" data-gal role="region" aria-roledescription="carousel" aria-label="Fotos del evento" tabindex="0"><div class="cr-track"><figure><img src="case/01.webp" alt="Banner de Noche Cero en Arena Pro" width="1500" height="1000" decoding="async"></figure><figure><img src="case/02.webp" alt="Set del stream: luces, consola y pantalla con la cuenta regresiva" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/03.webp" alt="El equipo de Dzencamera en la consola del stream" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/04.webp" alt="Monitor de cámara durante la transmisión en vivo" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/05.webp" alt="Creadores en el stream" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/06.webp" alt="Invitados de la noche" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/07.webp" alt="Invitados en la zona de fotos" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="case/08.webp" alt="Set del DJ" width="1500" height="1000" loading="lazy" decoding="async"></figure></div><button type="button" class="cr-nav prev" aria-label="Foto anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="cr-nav next" aria-label="Foto siguiente"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><span class="cr-cnt mono">01 / 08</span><div class="cr-dots"></div></div>
     <div class="cr-tx">
       <span class="tag mono"><i></i>Caso · 18.11.2026</span>
