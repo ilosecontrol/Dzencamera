@@ -215,7 +215,7 @@ footer{padding:84px 0 90px}
 .who{position:relative;z-index:1;margin:0 0 18px}
 .who b{display:block;font-size:19px;font-weight:700}
 .who span{color:var(--muted);font-size:15.5px}
-.contacts{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.contacts{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:12px;margin-bottom:0}
 .cbtn{display:inline-flex;align-items:center;gap:12px;border-radius:100px;padding:10px 24px 10px 10px;font-weight:600;font-size:16px;color:#fff;transition:transform .16s ease, filter .16s ease}
 .cbtn:hover{transform:translateY(-2px);filter:brightness(1.08)}
 .cbtn .ci{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;flex:none}
@@ -227,7 +227,7 @@ footer{padding:84px 0 90px}
 .nb{display:inline-block;background:#fff;color:#DD2A7B;font-size:10px;font-weight:800;letter-spacing:.08em;line-height:1;padding:4px 7px;border-radius:100px;text-transform:uppercase}
 .ig{background:linear-gradient(90deg,#F58529,#DD2A7B 45%,#8134AF 75%,#515BD4)}
 .li{background:#0A66C2;color:#fff}
-.geo{position:relative;z-index:1;color:var(--muted);font-size:15.5px;margin:0;max-width:56ch}
+.geo{position:relative;z-index:1;color:var(--muted);font-size:15.5px;margin:0 0 30px;max-width:56ch}
 
 @media (max-width:860px){
   .reels{grid-template-columns:1fr;gap:46px}
@@ -829,6 +829,7 @@ footer{padding-bottom:48px}
 <footer>
   <div class="final">
     <p class="cta">Напишите нам&nbsp;– найдем лучшее решение <em>именно&nbsp;для&nbsp;вас</em></p>
+    <p class="geo">Работаем по&nbsp;всей Аргентине и&nbsp;выезжаем за&nbsp;ее&nbsp;пределы.<br>Берем проекты на&nbsp;экспорт: снимаем для&nbsp;зарубежных заказчиков.</p>
     <p class="who"><b>Кирилл Долгов</b><span>CMO &amp; Creative Producer</span></p>
     <div class="contacts">
       <a class="cbtn wa" href="https://wa.me/5491172302477?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20Dzencamera%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82." target="_blank" rel="noopener">
@@ -837,7 +838,6 @@ footer{padding-bottom:48px}
         <span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span><span class="cl"><small>Instagram</small><span class="h">@dzencamera.studio <b class="nb">NEW</b></span></span></a>
       <a class="cbtn li" href="https://www.linkedin.com/company/dzencamera/" target="_blank" rel="noopener"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452z"/></svg></span><span class="cl"><small>LinkedIn</small>Dzencamera</span></a>
     </div>
-    <p class="geo">Работаем по&nbsp;всей Аргентине и&nbsp;выезжаем за&nbsp;ее&nbsp;пределы.<br>Берем проекты на&nbsp;экспорт: снимаем для&nbsp;зарубежных заказчиков.</p>
   </div>
   <div class="legal">
     <div class="legal-logo" aria-label="Dzencamera"><svg viewBox="0 0 800 800" aria-hidden="true"><circle cx="400" cy="400" r="250" fill="none" stroke="#EDEDED" stroke-width="40" stroke-linecap="round" stroke-dasharray="1420 151" transform="rotate(-27.7 400 400)"></circle><circle cx="576.8" cy="223.2" r="46" fill="#FF3131"></circle></svg><div class="word"><span class="dz">DZEN</span><span class="cm">CAMERA</span></div></div>
