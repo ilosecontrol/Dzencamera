@@ -17,23 +17,25 @@
 <meta name="description" content="Full-cycle creative video production in Buenos Aires: commercials, food, events and live streaming.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dzencamera">
-<meta property="og:url" content="https://ilosecontrol.github.io/Dzencamera/en.html">
+<meta property="og:url" content="https://dzencamera.com.ar/en.html">
 <meta property="og:title" content="Dzencamera | Creative Video Production">
 <meta property="og:description" content="Full-cycle creative video production in Buenos Aires: commercials, food, events and live streaming.">
-<meta property="og:image" content="https://ilosecontrol.github.io/Dzencamera/og.jpg">
+<meta property="og:image" content="https://dzencamera.com.ar/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Dzencamera">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://ilosecontrol.github.io/Dzencamera/og.jpg">
+<meta name="twitter:image" content="https://dzencamera.com.ar/og.jpg">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="icon-v2.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
 <meta name="robots" content="index, follow">
-<link rel="alternate" hreflang="es" href="https://ilosecontrol.github.io/Dzencamera/">
-<link rel="alternate" hreflang="en" href="https://ilosecontrol.github.io/Dzencamera/en.html">
-<link rel="alternate" hreflang="ru" href="https://ilosecontrol.github.io/Dzencamera/ru.html">
+<link rel="canonical" href="https://dzencamera.com.ar/en.html">
+<link rel="alternate" hreflang="es" href="https://dzencamera.com.ar/">
+<link rel="alternate" hreflang="en" href="https://dzencamera.com.ar/en.html">
+<link rel="alternate" hreflang="ru" href="https://dzencamera.com.ar/ru.html">
+<link rel="alternate" hreflang="x-default" href="https://dzencamera.com.ar/">
 <style>
 .langs{display:flex;justify-content:flex-end;gap:6px;margin:0 0 14px}
 .langs a{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12px;letter-spacing:.12em;color:var(--muted);border:1px solid var(--line);border-radius:100px;padding:5px 12px;transition:color .2s ease,border-color .2s ease}
@@ -511,37 +513,63 @@ footer{padding-bottom:48px}
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "Organization",
- "name": "Dzencamera",
- "alternateName": "Dzencamera | Productora Audiovisual",
- "url": "https://ilosecontrol.github.io/Dzencamera/",
- "logo": "https://ilosecontrol.github.io/Dzencamera/icon-v2.png",
- "telephone": "+54 9 11 7230-2477",
- "address": {
-  "@type": "PostalAddress",
-  "addressLocality": "Buenos Aires",
-  "addressCountry": "AR"
- },
- "areaServed": "AR",
- "sameAs": [
-  "https://www.linkedin.com/company/dzencamera/",
-  "https://www.instagram.com/dzencamera.studio/"
- ],
- "founder": {
-  "@type": "Person",
-  "name": "Kirill Dolgov",
-  "jobTitle": "CMO & Creative Producer",
-  "sameAs": [
-   "https://www.linkedin.com/in/kirill-dolgov/"
-  ]
- }
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://dzencamera.com.ar/#organization",
+   "name": "Dzencamera",
+   "alternateName": "Dzencamera | Productora Audiovisual",
+   "url": "https://dzencamera.com.ar/",
+   "logo": "https://dzencamera.com.ar/icon-v2.png",
+   "telephone": "+54 9 11 7230-2477",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Buenos Aires",
+    "addressCountry": "AR"
+   },
+   "areaServed": "AR",
+   "sameAs": [
+    "https://www.linkedin.com/company/dzencamera/",
+    "https://www.instagram.com/dzencamera.studio/"
+   ],
+   "founder": {
+    "@id": "https://dzencamera.com.ar/#kirill-dolgov"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://dzencamera.com.ar/#kirill-dolgov",
+   "name": "Kirill Dolgov",
+   "jobTitle": "CMO & Creative Producer / Co-founder",
+   "worksFor": {
+    "@id": "https://dzencamera.com.ar/#organization"
+   },
+   "sameAs": [
+    "https://www.linkedin.com/in/kirill-dolgov/"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://dzencamera.com.ar/#website",
+   "url": "https://dzencamera.com.ar/",
+   "name": "Dzencamera",
+   "inLanguage": [
+    "es",
+    "en",
+    "ru"
+   ],
+   "publisher": {
+    "@id": "https://dzencamera.com.ar/#organization"
+   }
+  }
+ ]
 }
 </script>
 </head>
 <body>
 
 <div class="wrap hero">
-  <nav class="langs" aria-label="Language"><a href="index.html" hreflang="es" lang="es">ES</a><a href="en.html" hreflang="en" lang="en" aria-current="page">EN</a><a href="ru.html" hreflang="ru" lang="ru">RU</a></nav>
+  <nav class="langs" aria-label="Language"><a href="./" hreflang="es" lang="es">ES</a><a href="en.html" hreflang="en" lang="en" aria-current="page">EN</a><a href="ru.html" hreflang="ru" lang="ru">RU</a></nav>
   <div class="hero-card">
     <div class="rig" aria-hidden="true">
       <div class="rigwrap">
