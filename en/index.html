@@ -523,6 +523,7 @@ a.logo:focus-visible,a.legal-logo:focus-visible{outline:2px solid var(--text);ou
 .logo svg.logo-full{width:auto;height:64px}
 @media (max-width:560px){.logo svg.logo-full{height:52px}}
 .legal-logo svg.logo-full{width:auto;height:30px}
+.faq{display:grid;gap:10px}.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 22px;transition:border-color .2s}.faq details[open]{border-color:var(--line-2)}.faq summary{cursor:pointer;list-style:none;position:relative;padding:20px 36px 20px 0;font-weight:700;font-size:17px;line-height:1.35}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);color:var(--red);font-size:24px;font-weight:400;transition:transform .2s}.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}.faq summary:focus-visible{outline:2px solid var(--text);outline-offset:4px;border-radius:8px}.faq p{margin:0 0 20px;color:var(--muted);font-size:16px;max-width:70ch}
 .wa-float.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
 .wa-float::before,.wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;opacity:0;pointer-events:none;animation:wa-ring 3s ease-out 2s infinite}
 .wa-float::after{animation-delay:2.35s}
@@ -530,93 +531,166 @@ a.logo:focus-visible,a.legal-logo:focus-visible{outline:2px solid var(--text);ou
 .wa-float.is-hidden::before,.wa-float.is-hidden::after{animation:none}
 @media (prefers-reduced-motion:reduce){.wa-float{transition:none}.wa-float::before,.wa-float::after{animation:none}}
 </style>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "Organization",
-   "@id": "https://dzencamera.com.ar/#organization",
-   "name": "Dzencamera",
-   "alternateName": "Dzencamera | Productora Audiovisual",
-   "url": "https://dzencamera.com.ar/",
-   "logo": "https://dzencamera.com.ar/icon-v2.png",
-   "telephone": "+54 9 11 7230-2477",
-   "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Buenos Aires",
-    "addressCountry": "AR"
-   },
-   "areaServed": "AR",
-   "sameAs": [
-    "https://www.linkedin.com/company/dzencamera/",
-    "https://www.instagram.com/dzencamera.studio/"
-   ],
-   "founder": [
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@id": "https://dzencamera.com.ar/#valeria-putitskaya"
+      "@type": "Organization",
+      "@id": "https://dzencamera.com.ar/#organization",
+      "name": "Dzencamera",
+      "alternateName": "Dzencamera | Productora Audiovisual",
+      "url": "https://dzencamera.com.ar/",
+      "logo": "https://dzencamera.com.ar/icon-v2.png",
+      "telephone": "+54 9 11 7230-2477",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Buenos Aires",
+        "addressCountry": "AR"
+      },
+      "areaServed": "AR",
+      "sameAs": [
+        "https://www.linkedin.com/company/dzencamera/",
+        "https://www.instagram.com/dzencamera.studio/"
+      ],
+      "founder": [
+        {
+          "@id": "https://dzencamera.com.ar/#valeria-putitskaya"
+        },
+        {
+          "@id": "https://dzencamera.com.ar/#natalia-arsentyeva"
+        },
+        {
+          "@id": "https://dzencamera.com.ar/#kirill-dolgov"
+        }
+      ]
     },
     {
-     "@id": "https://dzencamera.com.ar/#natalia-arsentyeva"
+      "@type": "Person",
+      "@id": "https://dzencamera.com.ar/#kirill-dolgov",
+      "name": "Kirill Dolgov",
+      "jobTitle": "CMO & Creative Producer",
+      "worksFor": {
+        "@id": "https://dzencamera.com.ar/#organization"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/kirill-dolgov/"
+      ]
     },
     {
-     "@id": "https://dzencamera.com.ar/#kirill-dolgov"
+      "@type": "Person",
+      "@id": "https://dzencamera.com.ar/#valeria-putitskaya",
+      "name": "Valeria Putitskaya",
+      "jobTitle": "Creative Director",
+      "worksFor": {
+        "@id": "https://dzencamera.com.ar/#organization"
+      },
+      "sameAs": [
+        "https://www.instagram.com/putitskaya_valeria/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://dzencamera.com.ar/#natalia-arsentyeva",
+      "name": "Natalia Arsentyeva",
+      "jobTitle": "Director of Photography",
+      "worksFor": {
+        "@id": "https://dzencamera.com.ar/#organization"
+      },
+      "sameAs": [
+        "https://www.instagram.com/dzencamera_ba/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://dzencamera.com.ar/#website",
+      "url": "https://dzencamera.com.ar/",
+      "name": "Dzencamera",
+      "inLanguage": [
+        "es",
+        "en",
+        "ru"
+      ],
+      "publisher": {
+        "@id": "https://dzencamera.com.ar/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dzencamera.com.ar/en/#faq",
+      "url": "https://dzencamera.com.ar/en/",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://dzencamera.com.ar/#website"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does Dzencamera do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We are a video production company based in Buenos Aires. We make brand videos, commercials, food and event content, live streams and creator integrations. We handle the full cycle, from idea to finished material: pre-production, production and post-production."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a video cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We don't have a fixed rate. Every budget is calculated individually on request, based on the complexity and scope of the project. Tell us about your task: we'll find the best solution and come back with the idea and the budget."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does delivery take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the complexity and scope of the project. A small project usually takes 2–3 days, including the shoot day. For a big project (actors, several locations, multi-camera shooting, different times of day), every stage takes longer: pre-production, the shoot and post-production."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the process?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Brief, concept and budget, pre-production, shoot, post-production and delivery. Everything is approved with you before work starts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you own your equipment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, all of it: cameras, lenses, lights, sound, stabilization, drone and editing stations. That's why rentals don't inflate the budget."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you develop the idea and script?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. If you don't have an idea, visual style or graphics yet, we develop them for the project."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work with influencers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We select creators, negotiate, shoot and make sure the posts go live. We deliver the report no earlier than two weeks after the video goes live, when the stats are more accurate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work outside Buenos Aires?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We work across Argentina, travel abroad when the project requires it and do export projects for international clients."
+          }
+        }
+      ]
     }
-   ]
-  },
-  {
-   "@type": "Person",
-   "@id": "https://dzencamera.com.ar/#kirill-dolgov",
-   "name": "Kirill Dolgov",
-   "jobTitle": "CMO & Creative Producer",
-   "worksFor": {
-    "@id": "https://dzencamera.com.ar/#organization"
-   },
-   "sameAs": [
-    "https://www.linkedin.com/in/kirill-dolgov/"
-   ]
-  },
-  {
-   "@type": "Person",
-   "@id": "https://dzencamera.com.ar/#valeria-putitskaya",
-   "name": "Valeria Putitskaya",
-   "jobTitle": "Creative Director",
-   "worksFor": {
-    "@id": "https://dzencamera.com.ar/#organization"
-   },
-   "sameAs": [
-    "https://www.instagram.com/putitskaya_valeria/"
-   ]
-  },
-  {
-   "@type": "Person",
-   "@id": "https://dzencamera.com.ar/#natalia-arsentyeva",
-   "name": "Natalia Arsentyeva",
-   "jobTitle": "Director of Photography",
-   "worksFor": {
-    "@id": "https://dzencamera.com.ar/#organization"
-   },
-   "sameAs": [
-    "https://www.instagram.com/dzencamera_ba/"
-   ]
-  },
-  {
-   "@type": "WebSite",
-   "@id": "https://dzencamera.com.ar/#website",
-   "url": "https://dzencamera.com.ar/",
-   "name": "Dzencamera",
-   "inLanguage": [
-    "es",
-    "en",
-    "ru"
-   ],
-   "publisher": {
-    "@id": "https://dzencamera.com.ar/#organization"
-   }
-  }
- ]
-}
-</script>
+  ]
+}</script>
 </head>
 <body>
 
@@ -838,6 +912,21 @@ a.logo:focus-visible,a.legal-logo:focus-visible{outline:2px solid var(--text);ou
     <li><span class="tcode mono">Scene 05</span><div><h3>Post-production and&nbsp;delivery</h3><p>Editing, color grading, sound mixing, graphics, infographics, subtitles. Revisions within the&nbsp;agreed scope. We&nbsp;deliver the&nbsp;files in&nbsp;the&nbsp;formats you&nbsp;need.</p></div></li>
     <li><span class="tcode mono">Scene 06</span><div><h3>Promotion <span class="opt">on&nbsp;request</span></h3><p>The&nbsp;footage can&nbsp;go&nbsp;to&nbsp;work right away: we&nbsp;set&nbsp;up&nbsp;and&nbsp;run&nbsp;ad&nbsp;campaigns across platforms. We&nbsp;also take care of&nbsp;creators and&nbsp;integrations: see&nbsp;<a href="#creators">Creators and&nbsp;influencers</a>.</p></div></li>
   </ol></div>
+</section>
+
+<section id="faq">
+  <span class="kicker mono"><span class="rec"><i></i>07</span> · FAQ</span>
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>What does Dzencamera do?</summary><p>We&nbsp;are&nbsp;a&nbsp;video production company based in&nbsp;Buenos Aires. We&nbsp;make brand videos, commercials, food and&nbsp;event content, live streams and&nbsp;creator integrations. We&nbsp;handle the&nbsp;full cycle, from idea to&nbsp;finished material: pre-production, production and&nbsp;post-production.</p></details>
+    <details><summary>How&nbsp;much does a&nbsp;video cost?</summary><p>We&nbsp;don't&nbsp;have a&nbsp;fixed rate. Every budget is&nbsp;calculated individually on&nbsp;request, based on&nbsp;the&nbsp;complexity and&nbsp;scope of&nbsp;the&nbsp;project. Tell us&nbsp;about your task: we'll&nbsp;find the&nbsp;best solution and&nbsp;come back with the&nbsp;idea and&nbsp;the&nbsp;budget.</p></details>
+    <details><summary>How&nbsp;long does delivery take?</summary><p>It&nbsp;depends on&nbsp;the&nbsp;complexity and&nbsp;scope of&nbsp;the&nbsp;project. A&nbsp;small project usually takes 2–3 days, including the&nbsp;shoot day. For&nbsp;a&nbsp;big&nbsp;project (actors, several locations, multi-camera shooting, different times of&nbsp;day), every stage takes longer: pre-production, the&nbsp;shoot and&nbsp;post-production.</p></details>
+    <details><summary>What is&nbsp;the&nbsp;process?</summary><p>Brief, concept and&nbsp;budget, pre-production, shoot, post-production and&nbsp;delivery. Everything is&nbsp;approved with you&nbsp;before work starts.</p></details>
+    <details><summary>Do&nbsp;you&nbsp;own&nbsp;your equipment?</summary><p>Yes, all&nbsp;of&nbsp;it: cameras, lenses, lights, sound, stabilization, drone and&nbsp;editing stations. That's&nbsp;why&nbsp;rentals don't&nbsp;inflate the&nbsp;budget.</p></details>
+    <details><summary>Can&nbsp;you&nbsp;develop the&nbsp;idea and&nbsp;script?</summary><p>Yes. If&nbsp;you&nbsp;don't&nbsp;have an&nbsp;idea, visual style or&nbsp;graphics yet, we&nbsp;develop them for&nbsp;the&nbsp;project.</p></details>
+    <details><summary>Do&nbsp;you&nbsp;work with influencers?</summary><p>Yes. We&nbsp;select creators, negotiate, shoot and&nbsp;make sure the&nbsp;posts go&nbsp;live. We&nbsp;deliver the&nbsp;report no&nbsp;earlier than two&nbsp;weeks after the&nbsp;video goes live, when the&nbsp;stats are&nbsp;more accurate.</p></details>
+    <details><summary>Do&nbsp;you&nbsp;work outside Buenos Aires?</summary><p>Yes. We&nbsp;work across Argentina, travel abroad when the&nbsp;project requires it&nbsp;and&nbsp;do&nbsp;export projects for&nbsp;international clients.</p></details>
+  </div>
 </section>
 
 <footer>
