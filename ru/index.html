@@ -525,6 +525,8 @@ a.logo:focus-visible,a.legal-logo:focus-visible{outline:2px solid var(--text);ou
 .legal-logo svg.logo-full{width:auto;height:30px}
 .faq{display:grid;gap:10px}.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 22px;transition:border-color .2s}.faq details[open]{border-color:var(--line-2)}.faq summary{cursor:pointer;list-style:none;position:relative;padding:20px 36px 20px 0;font-weight:700;font-size:17px;line-height:1.35}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);color:var(--red);font-size:24px;font-weight:400;transition:transform .2s}.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}.faq summary:focus-visible{outline:2px solid var(--text);outline-offset:4px;border-radius:8px}.faq p{margin:0 0 20px;color:var(--muted);font-size:16px;max-width:70ch}
 .topnav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 14px}.topnav .langs{margin:0}.menu{display:flex;gap:6px;flex-wrap:wrap}.menu a{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:100px;padding:5px 12px;transition:color .2s ease,border-color .2s ease}.menu a:hover{color:var(--text);border-color:var(--line-2)}.menu a[aria-current]{color:#fff;background:var(--red);border-color:var(--red)}h1 .h1-sub{display:block;font-size:.42em;font-weight:700;line-height:1.25;letter-spacing:-.01em;margin-top:16px;max-width:30ch}
+.reel .more{margin:0}.reel .more a{color:var(--red);font-weight:600}.niches{margin:34px 0 0;color:var(--muted);font-size:15.8px;max-width:none}.niches a{color:var(--text);text-decoration:underline;text-underline-offset:3px}
+@media (min-width:861px){.reels{grid-template-columns:repeat(6,minmax(0,1fr))}.reels>.reel{grid-column:span 2}.reels>.reel:nth-child(4){grid-column:2/span 2}}.reel-gal{margin:0 0 20px;border-radius:18px}.reels .cr-gal{aspect-ratio:3/2;min-height:0}.reels .reel-gal,.reels .reel-scene{width:100%;max-width:520px;align-self:center}.reels .reel-scene{height:auto;aspect-ratio:3/2;margin:0 0 20px;display:flex;align-items:center}.reels .reel-scene svg{height:auto}
 .wa-float.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
 .wa-float::before,.wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;opacity:0;pointer-events:none;animation:wa-ring 3s ease-out 2s infinite}
 .wa-float::after{animation-delay:2.35s}
@@ -754,8 +756,8 @@ a.logo:focus-visible,a.legal-logo:focus-visible{outline:2px solid var(--text);ou
 <div class="wrap">
 
 <section id="works">
-  <span class="kicker mono"><span class="rec"><i></i>01</span> · Работы</span>
-  <h2>Наши работы</h2>
+  <span class="kicker mono"><span class="rec"><i></i>01</span> · Услуги</span>
+  <h2>Что&nbsp;снимаем</h2>
   <div class="reels">
 
     <div class="reel">
@@ -803,11 +805,59 @@ a.logo:focus-visible,a.legal-logo:focus-visible{outline:2px solid var(--text);ou
       </div>
     </div>
 
+
+    <div class="reel">
+      <div class="cs-gal reel-gal"><div class="cr-gal" data-gal role="region" aria-roledescription="carousel" aria-label="Фото трансляции" tabindex="0"><div class="cr-track"><figure><img src="/case/11.jpg" alt="Площадка для стрима с камерами и светом" width="1500" height="1000" decoding="async"></figure><figure><img src="/case/12.jpg" alt="Оператор снимает эфир на Kick" width="1500" height="1000" loading="lazy" decoding="async"></figure><figure><img src="/case/13.jpg" alt="Экран с обратным отсчетом до запуска GTA 6" width="1500" height="1000" loading="lazy" decoding="async"></figure></div><button type="button" class="cr-nav prev" aria-label="Предыдущее фото"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="cr-nav next" aria-label="Следующее фото"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><span class="cr-cnt mono">01 / 03</span><div class="cr-dots"></div></div></div>
+      <div>
+        <span class="tag mono"><b>●</b> Трансляции</span>
+        <h3>Онлайн-трансляции</h3>
+        <p>Многокамерные эфиры с&nbsp;профессиональным звуком и&nbsp;режиссерским пультом: титры, гибридный формат, подкасты и&nbsp;серии эфиров. Вещаем на&nbsp;нужную вам&nbsp;площадку.</p>
+        <p class="more"><a href="#case">Кейс: ночь запуска GTA&nbsp;6 ↓</a></p>
+      </div>
+    </div>
+
+    <div class="reel">
+      <div class="scene sc-s reel-scene" aria-hidden="true"><svg viewBox="0 0 280 120"><g><circle class="av" cx="44" cy="40" r="17"/><circle class="hd" cx="44" cy="36" r="6"/><path d="M35 51a9 7 0 0 1 18 0" fill="#3A3A40"/></g><g class="pick p1"><circle class="av" cx="92" cy="40" r="17"/><circle class="hd" cx="92" cy="36" r="6"/><path d="M83 51a9 7 0 0 1 18 0" fill="#3A3A40"/></g><g><circle class="av" cx="140" cy="40" r="17"/><circle class="hd" cx="140" cy="36" r="6"/><path d="M131 51a9 7 0 0 1 18 0" fill="#3A3A40"/></g><g><circle class="av" cx="188" cy="40" r="17"/><circle class="hd" cx="188" cy="36" r="6"/><path d="M179 51a9 7 0 0 1 18 0" fill="#3A3A40"/></g><g><circle class="av" cx="236" cy="40" r="17"/><circle class="hd" cx="236" cy="36" r="6"/><path d="M227 51a9 7 0 0 1 18 0" fill="#3A3A40"/></g><g class="pick p3"><circle class="av" cx="44" cy="84" r="17"/><circle class="hd" cx="44" cy="80" r="6"/><path d="M35 95a9 7 0 0 1 18 0" fill="#3A3A40"/></g><g><circle class="av" cx="92" cy="84" r="17"/><circle class="hd" cx="92" cy="80" r="6"/><path d="M83 95a9 7 0 0 1 18 0" fill="#3A3A40"/></g><g><circle class="av" cx="140" cy="84" r="17"/><circle class="hd" cx="140" cy="80" r="6"/><path d="M131 95a9 7 0 0 1 18 0" fill="#3A3A40"/></g><g class="pick p2"><circle class="av" cx="188" cy="84" r="17"/><circle class="hd" cx="188" cy="80" r="6"/><path d="M179 95a9 7 0 0 1 18 0" fill="#3A3A40"/></g><g><circle class="av" cx="236" cy="84" r="17"/><circle class="hd" cx="236" cy="80" r="6"/><path d="M227 95a9 7 0 0 1 18 0" fill="#3A3A40"/></g><rect class="scan" x="22" y="14" width="44" height="96" rx="10"/></svg></div>
+      <div>
+        <span class="tag mono"><b>●</b> Блогеры</span>
+        <h3>Блогеры и&nbsp;интеграции</h3>
+        <p>Подбираем авторов под&nbsp;вашу аудиторию, а&nbsp;не&nbsp;по&nbsp;числу подписчиков. Договариваемся, снимаем своей техникой, следим за&nbsp;выходом и&nbsp;отдаем отчет.</p>
+        <p class="more"><a href="#case">Кейс: ночь запуска GTA&nbsp;6 ↓</a></p>
+      </div>
+    </div>
+  </div>
+  <p class="niches">Также снимаем для&nbsp;клиник и&nbsp;эстетической медицины, красоты и&nbsp;велнеса, товаров и&nbsp;<span style="white-space:nowrap">e-commerce</span>, недвижимости и&nbsp;хоспиталити, образования и&nbsp;экспертов. Вашей задачи нет&nbsp;в&nbsp;списке? <a href="https://wa.me/5491172302477?text=Hola%2C%20les%20escribo%20desde%20la%20web%20de%20Dzencamera%3A%20quiero%20consultar%20por%20un%20proyecto." target="_blank" rel="noopener" data-loc="niches">Напишите нам</a>.</p>
+</section>
+
+<section>
+  <span class="kicker mono"><span class="rec"><i></i>02</span> · Подход</span>
+  <h2>Чем&nbsp;мы&nbsp;отличаемся</h2>
+  <div class="pillars">
+    <div class="pl">
+      <div class="scene sc-a" aria-hidden="true"><svg viewBox="0 0 280 120"><g class="bars"><rect x="40" y="70" width="22" height="34" rx="4"/><rect x="74" y="52" width="22" height="52" rx="4"/><rect x="108" y="80" width="22" height="24" rx="4"/><rect x="142" y="38" width="22" height="66" rx="4" class="hot"/><rect x="176" y="60" width="22" height="44" rx="4"/><rect x="210" y="74" width="22" height="30" rx="4"/></g><g class="lens"><circle cx="0" cy="0" r="26"/><line x1="18" y1="18" x2="34" y2="34"/></g></svg></div><span class="n mono">A&nbsp;· Задача</span>
+      <h3>Разбираем задачу</h3>
+      <p>Сначала изучаем бизнес, аудиторию и&nbsp;рынок: что&nbsp;мешает клиенту выбрать вас&nbsp;и&nbsp;что&nbsp;должно остаться после просмотра. В&nbsp;команде есть люди, которые годами руководили маркетингом.</p>
+    </div>
+    <div class="pl">
+      <div class="scene sc-b" aria-hidden="true"><svg viewBox="0 0 280 120"><g class="sb"><rect x="22" y="22" width="68" height="46" rx="6"/><rect x="106" y="22" width="68" height="46" rx="6"/><rect x="190" y="22" width="68" height="46" rx="6"/><path class="d1" d="M32 58 L50 40 L62 52 L72 44 L82 58"/><circle class="d2" cx="140" cy="45" r="12"/><path class="d3" d="M200 58 h48 M200 48 h32 M200 38 h40"/><line class="ln" x1="22" y1="88" x2="258" y2="88"/><line class="ln" x1="22" y1="100" x2="190" y2="100"/></g></svg></div><span class="n mono">B&nbsp;· Идея</span>
+      <h3>Придумываем идею под&nbsp;смысл</h3>
+      <p>Ищем форму, в&nbsp;которой ваше сообщение дойдет: концепцию, сценарий, визуальное решение. Не&nbsp;красивые референсы, а&nbsp;ответ на&nbsp;задачу.</p>
+    </div>
+    <div class="pl">
+      <div class="scene sc-c" aria-hidden="true"><div class="vfinder"><i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i><span class="r mono"><i></i>REC</span><span class="tc mono" data-tc>00:00:00:00</span><span class="focus"></span><span class="iso mono">4K · 25P · ISO&nbsp;800</span></div></div><span class="n mono">C&nbsp;· Съемка</span>
+      <h3>Своя команда и&nbsp;техника</h3>
+      <p>Камеры, свет, звук и&nbsp;монтаж свои. Аренда не&nbsp;съедает смету, а&nbsp;качество не&nbsp;зависит от&nbsp;подрядчиков.</p>
+    </div>
+    <div class="pl">
+      <div class="scene sc-d" aria-hidden="true"><div class="fmts"><span class="f f916"><b class="mono">9:16</b></span><span class="f f169"><b class="mono">16:9</b></span><span class="f f11"><b class="mono">1:1</b></span></div><div class="exp"><span class="mono lbl">Экспорт</span><span class="bar"><i></i></span><span class="mono pct" data-pct>0%</span></div></div><span class="n mono">D&nbsp;· Выдача</span>
+      <h3>Отдаем в&nbsp;нужном виде</h3>
+      <p>Форматы, версии и&nbsp;площадки оговариваем заранее и&nbsp;отдаем готовым к&nbsp;публикации.</p>
+    </div>
   </div>
 </section>
 
 <section id="case" class="cs">
-  <span class="kicker mono"><span class="rec"><i></i>02</span> · Кейс</span>
+  <span class="kicker mono"><span class="rec"><i></i>03</span> · Кейс</span>
   <div class="cr-case cs-card">
     <div class="cr-tx">
       <span class="tag mono"><i></i>Кейс · 18.11.2026</span>
@@ -822,101 +872,20 @@ a.logo:focus-visible,a.legal-logo:focus-visible{outline:2px solid var(--text);ou
   <p class="cs-credit">Фото: <a href="https://www.instagram.com/photovandrey/" target="_blank" rel="noopener">Андрей Виноградов</a></p>
 </section>
 
-<div class="mq" aria-hidden="true"><div class="mq-track"><div class="mq-row"><span>Гастрономия</span><i>●</i><span>Клиники</span><i>●</i><span>Красота</span><i>●</i><span>Товар и&nbsp;e-commerce</span><i>●</i><span>Недвижимость</span><i>●</i><span>Образование</span><i>●</i><span>Блогеры</span><i>●</i><span>Клипы</span><i>●</i><span>Мероприятия</span><i>●</i><span>Трансляции</span><i>●</i></div><div class="mq-row"><span>Гастрономия</span><i>●</i><span>Клиники</span><i>●</i><span>Красота</span><i>●</i><span>Товар и&nbsp;e-commerce</span><i>●</i><span>Недвижимость</span><i>●</i><span>Образование</span><i>●</i><span>Блогеры</span><i>●</i><span>Клипы</span><i>●</i><span>Мероприятия</span><i>●</i><span>Трансляции</span><i>●</i></div></div></div>
 <section>
-  <span class="kicker mono"><span class="rec"><i></i>03</span> · Форматы</span>
-  <h2>Снимаем и&nbsp;другие задачи</h2>
-  <div class="formats">
-    <div class="fmt"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" stroke-width="1.4"/><path d="M10.2 6.5h3.6v3.7h3.7v3.6h-3.7v3.7h-3.6v-3.7H6.5v-3.6h3.7z" fill="#FF3131" stroke="none"/></svg></div><span>Клиники и&nbsp;эстетическая медицина</span></div>
-    <div class="fmt"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg></div><span>Красота и&nbsp;велнес</span></div>
-    <div class="fmt"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 7.5L12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5L12 12l9-4.5M12 12v9"/></svg></div><span>Товар, производство и&nbsp;<span style="white-space:nowrap">e-commerce</span></span></div>
-    <div class="fmt"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div><span>Недвижимость и&nbsp;хоспиталити</span></div>
-    <div class="fmt"><div class="ico"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div><span>Образование и&nbsp;эксперты</span></div>
-    <div class="fmt"><div class="ico"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div><span>Блогеры и&nbsp;рекламные интеграции</span></div>
-    <div class="fmt"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M3 9l2.5-5.5 4 1.8L7 10.8M9.5 5.3l4-1.8 2.5 5.5M13.5 3.5l4 1.8"/></svg></div><span>Имидж, клипы и&nbsp;креатив</span></div>
-    <div class="fmt"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><span>Ваша задача, если ее&nbsp;нет&nbsp;в&nbsp;списке</span></div>
-  </div>
-
-  <div class="live">
-    <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><path d="M8.2 8.2a5.4 5.4 0 0 0 0 7.6M15.8 8.2a5.4 5.4 0 0 1 0 7.6M5.3 5.3a9.5 9.5 0 0 0 0 13.4M18.7 5.3a9.5 9.5 0 0 1 0 13.4"/></svg></div>
-    <div>
-      <h3>Онлайн-трансляции <span class="mono"><i></i>Live</span></h3>
-      <p>Многокамерные трансляции с&nbsp;профессиональным звуком и&nbsp;режиссерским пультом, титры, гибридный формат, серии эфиров и&nbsp;подкастов. Вещание на&nbsp;нужную вам&nbsp;площадку.</p>
-    </div>
-  </div>
-</section>
-
-<section id="creators" class="cr">
-  <span class="kicker mono"><span class="rec"><i></i>04</span> · Блогеры</span>
-  <h2>Блогеры и&nbsp;инфлюенсеры</h2>
-  <p class="cr-lead">Подбираем авторов и&nbsp;создателей контента под&nbsp;вашу задачу, договариваемся, снимаем и&nbsp;выпускаем интеграцию. Вся&nbsp;коммуникация с&nbsp;блогерами и&nbsp;контроль выхода контента на&nbsp;нашей стороне.</p>
-  <div class="pillars">
-    <div class="pl">
-      <div class="scene sc-s" aria-hidden="true"><svg viewBox="0 0 280 120"><g><circle class="av" cx="44" cy="40" r="17"/><circle class="hd" cx="44" cy="36" r="6"/><path d="M35 51a9 7 0 0 1 18 0" fill="#3A3A40"/></g><g class="pick p1"><circle class="av" cx="92" cy="40" r="17"/><circle class="hd" cx="92" cy="36" r="6"/><path d="M83 51a9 7 0 0 1 18 0" fill="#3A3A40"/></g><g><circle class="av" cx="140" cy="40" r="17"/><circle class="hd" cx="140" cy="36" r="6"/><path d="M131 51a9 7 0 0 1 18 0" fill="#3A3A40"/></g><g><circle class="av" cx="188" cy="40" r="17"/><circle class="hd" cx="188" cy="36" r="6"/><path d="M179 51a9 7 0 0 1 18 0" fill="#3A3A40"/></g><g><circle class="av" cx="236" cy="40" r="17"/><circle class="hd" cx="236" cy="36" r="6"/><path d="M227 51a9 7 0 0 1 18 0" fill="#3A3A40"/></g><g class="pick p3"><circle class="av" cx="44" cy="84" r="17"/><circle class="hd" cx="44" cy="80" r="6"/><path d="M35 95a9 7 0 0 1 18 0" fill="#3A3A40"/></g><g><circle class="av" cx="92" cy="84" r="17"/><circle class="hd" cx="92" cy="80" r="6"/><path d="M83 95a9 7 0 0 1 18 0" fill="#3A3A40"/></g><g><circle class="av" cx="140" cy="84" r="17"/><circle class="hd" cx="140" cy="80" r="6"/><path d="M131 95a9 7 0 0 1 18 0" fill="#3A3A40"/></g><g class="pick p2"><circle class="av" cx="188" cy="84" r="17"/><circle class="hd" cx="188" cy="80" r="6"/><path d="M179 95a9 7 0 0 1 18 0" fill="#3A3A40"/></g><g><circle class="av" cx="236" cy="84" r="17"/><circle class="hd" cx="236" cy="80" r="6"/><path d="M227 95a9 7 0 0 1 18 0" fill="#3A3A40"/></g><rect class="scan" x="22" y="14" width="44" height="96" rx="10"/></svg></div><span class="n mono">A&nbsp;· Подбор</span>
-      <h3>Под&nbsp;вашу аудиторию и&nbsp;задачу, а&nbsp;не&nbsp;по&nbsp;числу подписчиков</h3>
-      <p>Изучаем аккаунты и&nbsp;их&nbsp;аналитику, смотрим на&nbsp;тон&nbsp;и&nbsp;подачу автора и&nbsp;только после этого предлагаем.</p>
-    </div>
-    <div class="pl">
-      <div class="scene sc-g" aria-hidden="true"><svg viewBox="0 0 280 120"><g class="m m1"><rect class="bb" x="20" y="14" width="140" height="26" rx="13"/><line class="ln" x1="34" y1="27" x2="130" y2="27"/></g><g class="m m2"><rect class="bb me" x="110" y="48" width="140" height="26" rx="13"/><line class="ln" x1="124" y1="61" x2="212" y2="61"/></g><g class="m m3"><rect class="bb" x="20" y="82" width="110" height="26" rx="13"/><line class="ln" x1="34" y1="95" x2="100" y2="95"/></g><g class="ok"><circle cx="236" cy="92" r="15"/><path d="M229 92l5 5 9-10"/></g></svg></div><span class="n mono">B&nbsp;· Договоренности</span>
-      <h3>Своя база авторов</h3>
-      <p>Работаем со&nbsp;своей базой авторов и&nbsp;связываемся с&nbsp;новыми под&nbsp;задачу. Согласовываем условия, сроки и&nbsp;сценарий, а&nbsp;итог утверждаете вы: процесс под&nbsp;вашим контролем, но&nbsp;без&nbsp;затрат ваших ресурсов.</p>
-    </div>
-    <div class="pl">
-      <div class="scene sc-w" aria-hidden="true"><svg viewBox="0 0 280 120"><path class="beam" d="M118 60 L178 22 L178 98 Z"/><rect class="ph" x="176" y="12" width="56" height="96" rx="10"/><circle class="hd2" cx="204" cy="50" r="11"/><path class="bd" d="M186 92a18 16 0 0 1 36 0v6h-36z"/><circle class="rd" cx="188" cy="24" r="4"/><g class="cam"><rect x="52" y="44" width="58" height="34" rx="6"/><rect x="66" y="36" width="20" height="10" rx="3"/><circle cx="104" cy="61" r="11"/></g><path class="vf" d="M20 20v-8h8M260 20v-8h-8M20 100v8h8M260 100v8h-8"/></svg></div><span class="n mono">C&nbsp;· Съемка</span>
-      <h3>Снимаем вместе с&nbsp;автором</h3>
-      <p>Снимаем интеграцию своей командой и&nbsp;техникой, поэтому качество не&nbsp;зависит от&nbsp;телефона блогера. Если автор снимает сам&nbsp;и&nbsp;это&nbsp;часть его&nbsp;формата, сохраняем его&nbsp;подачу и&nbsp;берем на&nbsp;себя сценарий и&nbsp;контроль качества.</p>
-    </div>
-    <div class="pl">
-      <div class="scene sc-r" aria-hidden="true"><svg viewBox="0 0 280 120"><rect class="pb" x="20" y="18" width="40" height="54" rx="6"/><path d="M28 58l8-9 7 6 9-12" fill="none" stroke="#4a4a52" stroke-width="2.5" stroke-linecap="round"/><line class="ax" x1="76" y1="100" x2="262" y2="100"/><rect class="tk" x="76.0" y="103" width="2" height="5"/><rect class="tk" x="89.3" y="103" width="2" height="5"/><rect class="tk" x="102.6" y="103" width="2" height="5"/><rect class="tk" x="115.9" y="103" width="2" height="5"/><rect class="tk" x="129.2" y="103" width="2" height="5"/><rect class="tk" x="142.5" y="103" width="2" height="5"/><rect class="tk" x="155.8" y="103" width="2" height="5"/><rect class="tk" x="169.1" y="103" width="2" height="5"/><rect class="tk" x="182.4" y="103" width="2" height="5"/><rect class="tk" x="195.7" y="103" width="2" height="5"/><rect class="tk" x="209.0" y="103" width="2" height="5"/><rect class="tk" x="222.3" y="103" width="2" height="5"/><rect class="tk" x="235.6" y="103" width="2" height="5"/><rect class="tk" x="248.9" y="103" width="2" height="5"/><rect class="tk" x="262.2" y="103" width="2" height="5"/><path class="ar" d="M76 96 C110 92 130 80 160 64 S220 30 258 22 L258 100 L76 100 Z"/><path class="cv" d="M76 96 C110 92 130 80 160 64 S220 30 258 22"/><circle class="dt" cx="258" cy="22" r="5"/></svg></div><span class="n mono">D&nbsp;· Выпуск</span>
-      <h3>Следим за&nbsp;выходом и&nbsp;собираем результаты</h3>
-      <p>Контролируем, чтобы публикации вышли в&nbsp;нужный срок. Отчет собираем не&nbsp;раньше чем&nbsp;через две&nbsp;недели после выхода, когда пост наберет охваты.</p>
-    </div>
-  </div>
-  <ul class="chips"><li>Интеграции в&nbsp;контент автора</li><li>Блогеры на&nbsp;вашем событии</li><li>Контент-день с&nbsp;несколькими авторами</li><li>Амбассадоры на&nbsp;долгий срок</li></ul>
-</section>
-
-<section>
-  <span class="kicker mono"><span class="rec"><i></i>05</span> · Подход</span>
-  <h2>Из&nbsp;чего состоит наша работа</h2>
-  <div class="pillars">
-    <div class="pl">
-      <div class="scene sc-a" aria-hidden="true"><svg viewBox="0 0 280 120"><g class="bars"><rect x="40" y="70" width="22" height="34" rx="4"/><rect x="74" y="52" width="22" height="52" rx="4"/><rect x="108" y="80" width="22" height="24" rx="4"/><rect x="142" y="38" width="22" height="66" rx="4" class="hot"/><rect x="176" y="60" width="22" height="44" rx="4"/><rect x="210" y="74" width="22" height="30" rx="4"/></g><g class="lens"><circle cx="0" cy="0" r="26"/><line x1="18" y1="18" x2="34" y2="34"/></g></svg></div><span class="n mono">A&nbsp;· Задача</span>
-      <h3>Разбираем задачу</h3>
-      <p>Детально изучаем бизнес, задачу и&nbsp;рынок: какой продукт и&nbsp;цель, кто&nbsp;аудитория, что&nbsp;мешает ей&nbsp;выбрать вас, какая информация должна остаться после просмотра видео. В&nbsp;команде есть люди, которые годами руководили маркетингом, и&nbsp;продюсеры, которые превращают этот разбор в&nbsp;рабочую идею.</p>
-    </div>
-    <div class="pl">
-      <div class="scene sc-b" aria-hidden="true"><svg viewBox="0 0 280 120"><g class="sb"><rect x="22" y="22" width="68" height="46" rx="6"/><rect x="106" y="22" width="68" height="46" rx="6"/><rect x="190" y="22" width="68" height="46" rx="6"/><path class="d1" d="M32 58 L50 40 L62 52 L72 44 L82 58"/><circle class="d2" cx="140" cy="45" r="12"/><path class="d3" d="M200 58 h48 M200 48 h32 M200 38 h40"/><line class="ln" x1="22" y1="88" x2="258" y2="88"/><line class="ln" x1="22" y1="100" x2="190" y2="100"/></g></svg></div><span class="n mono">B&nbsp;· Идея</span>
-      <h3>Придумываем креатив под&nbsp;смысл</h3>
-      <p>Когда понятно, что&nbsp;нужно сказать, ищем форму, в&nbsp;которой это&nbsp;дойдет: концепцию, идею, сценарий, визуальное решение. Не&nbsp;подбор красивых референсов, а&nbsp;ответ на&nbsp;конкретную задачу.</p>
-    </div>
-    <div class="pl">
-      <div class="scene sc-c" aria-hidden="true"><div class="vfinder"><i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i><span class="r mono"><i></i>REC</span><span class="tc mono" data-tc>00:00:00:00</span><span class="focus"></span><span class="iso mono">4K · 25P · ISO&nbsp;800</span></div></div><span class="n mono">C&nbsp;· Съемка</span>
-      <h3>Снимаем своей командой и&nbsp;своей техникой</h3>
-      <p>Съемки любой сложности и&nbsp;в&nbsp;любых условиях. Техника наша, поэтому дополнительная аренда не&nbsp;съедает вашу смету, и&nbsp;на&nbsp;выходе вы&nbsp;получаете качественный результат.</p>
-    </div>
-    <div class="pl">
-      <div class="scene sc-d" aria-hidden="true"><div class="fmts"><span class="f f916"><b class="mono">9:16</b></span><span class="f f169"><b class="mono">16:9</b></span><span class="f f11"><b class="mono">1:1</b></span></div><div class="exp"><span class="mono lbl">Экспорт</span><span class="bar"><i></i></span><span class="mono pct" data-pct>0%</span></div></div><span class="n mono">D&nbsp;· Выдача</span>
-      <h3>Отдаем материал в&nbsp;нужном вам&nbsp;виде</h3>
-      <p>Форматы, версии и&nbsp;площадки оговариваем заранее и&nbsp;отдаем ровно то, о&nbsp;чем&nbsp;договорились, готовым к&nbsp;использованию и&nbsp;публикации.</p>
-    </div>
-  </div>
-</section>
-
-<section>
-  <span class="kicker mono"><span class="rec"><i></i>06</span> · Процесс</span>
+  <span class="kicker mono"><span class="rec"><i></i>04</span> · Процесс</span>
   <h2>Как&nbsp;идет работа</h2>
   <div class="tl-wrap"><div class="tl-line" aria-hidden="true"><i class="tl-fill"></i><i class="tl-head"></i></div><ol class="steps tl">
-    <li><span class="tcode mono">Сцена 01</span><div><h3>Бриф</h3><p>Мы&nbsp;предложим вам&nbsp;анкету, которую нужно заполнить. В&nbsp;ней&nbsp;собираем вводные: продукт, аудитория, повод для&nbsp;съемки и&nbsp;задача, которую нужно закрыть.</p></div></li>
-    <li><span class="tcode mono">Сцена 02</span><div><h3>Концепция и&nbsp;смета</h3><p>Разбираем ваш&nbsp;случай и&nbsp;возвращаемся с&nbsp;креативной идеей, форматом, объемом материала и&nbsp;сметой под&nbsp;эту&nbsp;концепцию. Если своего визуального стиля и&nbsp;графики у&nbsp;вас&nbsp;еще&nbsp;нет, можем разработать их&nbsp;под&nbsp;проект. Если задача решается дешевле, чем&nbsp;вы&nbsp;рассчитывали, скажем об&nbsp;этом прямо.</p></div></li>
-    <li><span class="tcode mono">Сцена 03</span><div><h3>Препродакшн</h3><p>Сценарий и&nbsp;раскадровка, локации, каст, реквизит, график смены. Все&nbsp;это&nbsp;утверждаем вместе с&nbsp;вами до&nbsp;выезда группы.</p></div></li>
-    <li><span class="tcode mono">Сцена 04</span><div><h3>Съемка</h3><p>Смена идет по&nbsp;утвержденному плану. Состав группы подбирается под&nbsp;ваш&nbsp;проект: грим, звук, актеры, спецэффекты и&nbsp;все&nbsp;остальное появляется на&nbsp;площадке тогда, когда этого требует задача.</p></div></li>
-    <li><span class="tcode mono">Сцена 05</span><div><h3>Постпродакшн и&nbsp;выдача</h3><p>Монтаж, цветокоррекция, сведение звука, графика, инфографика, субтитры. Правки в&nbsp;оговоренном объеме. Отдаем комплект файлов в&nbsp;тех&nbsp;форматах, которые вам&nbsp;нужны.</p></div></li>
-    <li><span class="tcode mono">Сцена 06</span><div><h3>Продвижение <span class="opt">по&nbsp;запросу</span></h3><p>Отснятый материал можно сразу запустить в&nbsp;работу: настраиваем и&nbsp;ведем рекламные кампании на&nbsp;разных площадках. Блогеров и&nbsp;интеграции тоже берем на&nbsp;себя, подробнее в&nbsp;разделе <a href="#creators">«Блогеры и&nbsp;инфлюенсеры»</a>.</p></div></li>
+    <li><span class="tcode mono">Сцена 01</span><div><h3>Бриф</h3><p>Вы&nbsp;заполняете анкету: подробно описываете продукт, задачу, аудиторию и&nbsp;повод для&nbsp;съемки.</p></div></li>
+    <li><span class="tcode mono">Сцена 02</span><div><h3>Концепция и&nbsp;смета</h3><p>Возвращаемся с&nbsp;идеей, форматом, объемом материала и&nbsp;сметой. Если задача решается дешевле, чем&nbsp;вы&nbsp;рассчитывали, скажем прямо.</p></div></li>
+    <li><span class="tcode mono">Сцена 03</span><div><h3>Препродакшн</h3><p>Сценарий, раскадровка, локации, каст и&nbsp;график смены. Все&nbsp;утверждаем с&nbsp;вами до&nbsp;съемки.</p></div></li>
+    <li><span class="tcode mono">Сцена 04</span><div><h3>Съемка</h3><p>Снимаем по&nbsp;утвержденному плану. Состав группы подбираем под&nbsp;проект.</p></div></li>
+    <li><span class="tcode mono">Сцена 05</span><div><h3>Постпродакшн и&nbsp;выдача</h3><p>Монтаж, цвет, звук, графика и&nbsp;субтитры, правки в&nbsp;оговоренном объеме. По&nbsp;запросу запускаем рекламу готового материала.</p></div></li>
   </ol></div>
 </section>
 
 <section id="faq">
-  <span class="kicker mono"><span class="rec"><i></i>07</span> · Вопросы</span>
+  <span class="kicker mono"><span class="rec"><i></i>05</span> · Вопросы</span>
   <h2>Частые вопросы</h2>
   <div class="faq">
     <details><summary>Чем&nbsp;занимается Dzencamera?</summary><p>Мы&nbsp;продакшн-студия из&nbsp;Буэнос-Айреса. Снимаем видео для&nbsp;брендов, рекламу, гастрономию и&nbsp;мероприятия, ведем трансляции и&nbsp;делаем интеграции с&nbsp;блогерами. Работаем полным циклом, от&nbsp;идеи до&nbsp;сдачи готового материала: препродакшн, продакшн и&nbsp;постпродакшн.</p></details>
