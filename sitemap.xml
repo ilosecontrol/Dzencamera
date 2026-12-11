@@ -72,4 +72,28 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://dzencamera.com.ar/ru/eventos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dzencamera.com.ar/eventos/"/>
   </url>
+  <url>
+    <loc>https://dzencamera.com.ar/publicidad/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dzencamera.com.ar/publicidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dzencamera.com.ar/en/publicidad/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dzencamera.com.ar/ru/publicidad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dzencamera.com.ar/publicidad/"/>
+  </url>
+  <url>
+    <loc>https://dzencamera.com.ar/en/publicidad/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dzencamera.com.ar/publicidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dzencamera.com.ar/en/publicidad/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dzencamera.com.ar/ru/publicidad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dzencamera.com.ar/publicidad/"/>
+  </url>
+  <url>
+    <loc>https://dzencamera.com.ar/ru/publicidad/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dzencamera.com.ar/publicidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dzencamera.com.ar/en/publicidad/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dzencamera.com.ar/ru/publicidad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dzencamera.com.ar/publicidad/"/>
+  </url>
 </urlset>
