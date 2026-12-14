@@ -23,11 +23,11 @@ SERVICES = {
 }
 # One main topic per article. A topic gets its own page when it has MIN_TOPIC articles.
 TOPICS = {
-    'publicidad': ('Publicidad', 'Artículos sobre videos publicitarios', 'Videos publicitarios y de marca: ideas, formatos, presupuesto y cómo pedir un video que venda.'),
-    'gastronomia': ('Gastronomía', 'Artículos sobre videos para gastronomía', 'Videos para restaurantes, bares y cafés: qué filmar, cómo prepararse y cómo usar el material en redes.'),
-    'eventos': ('Eventos', 'Artículos sobre filmación de eventos', 'Filmación de eventos y streaming: cámaras, tiempos, aftermovie y transmisión en vivo sin sorpresas.'),
-    'marketing': ('Marketing', 'Artículos sobre marketing con video', 'Marketing con video: objetivos, mercado, redes y publicidad paga para que un video trabaje para tu negocio.'),
-    'produccion': ('Producción', 'Artículos sobre producción audiovisual', 'Cómo se hace un video por dentro: brief, guion, rodaje, edición, derechos y trabajo con una productora.'),
+    'videos-publicitarios': ('Videos publicitarios', 'Artículos sobre videos publicitarios', 'Videos para marcas y negocios: ideas, ejemplos, presupuesto y cómo armar un buen brief.'),
+    'redes': ('Redes y contenido viral', 'Artículos sobre redes y contenido viral', 'Reels, ideas y formatos: por qué algunos videos se comparten y otros no, y cómo hacer contenido para redes.'),
+    'eventos': ('Eventos y streaming', 'Artículos sobre eventos y streaming', 'Filmación de eventos, aftermovies y transmisiones en vivo: cómo se preparan y qué conviene saber antes.'),
+    'produccion': ('Cómo se hace un video', 'Cómo se hace un video por dentro', 'Guion, rodaje, equipo y edición: cómo se hace un video, paso a paso y sin palabras raras.'),
+    'marketing': ('Marketing', 'Artículos sobre marketing', 'Estrategia, difusión, números e inteligencia artificial para que tus videos le sirvan al negocio.'),
 }
 MIN_TOPIC = 3
 PLACEHOLDER = re.compile(r'\[(?:ARTÍCULO|TEXTO) DE PRUEBA')
@@ -236,13 +236,13 @@ CSS = ('.crumbs{position:relative;z-index:2;font-family:"JetBrains Mono",ui-mono
        '.tbl tr{padding:14px 16px;border-bottom:1px solid var(--line)}.tbl tr:last-child{border-bottom:0}.tbl td{padding:0;border:0}.tbl td:first-child{color:var(--text);font-weight:600;margin-bottom:4px}'
        '.tbl:not(.two) td:not(:first-child){margin-top:6px}.tbl:not(.two) td:not(:first-child)::before{content:attr(data-l) ": ";color:var(--dim)}}'
        '.topics{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}.topics a{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12.5px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}'
-       '.topics a:hover,.topics a[aria-current]{color:var(--text);border-color:rgba(255,49,49,.6)}.pmeta .tp{color:var(--red);border:0}'
+       '.topics a:hover,.topics a[aria-current]{color:var(--text);border-color:rgba(255,49,49,.6)}.pmeta .tp,.topics a{border:1px solid var(--red);border-radius:999px;color:var(--text);transition:background .16s ease}.pmeta{align-items:center}.pmeta .tp{padding:4px 12px}.topics a[aria-current]{background:var(--red);color:#fff}@media (hover:hover){.pmeta a.tp:hover,.topics a:hover{background:var(--red);color:#fff}}'
        '.pmeta{display:flex;flex-wrap:wrap;gap:6px 14px;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12.5px;letter-spacing:.04em;color:var(--dim);margin:0 0 18px}'
        '.pmeta a{color:var(--muted);border-bottom:1px solid rgba(255,49,49,.5)}'
        '.cover{margin:0 0 8px;border-radius:24px;overflow:hidden;border:1px solid var(--line)}.cover img{display:block;width:100%;height:auto}.post .cover{margin:0 0 28px}.post .cover img{margin:0;border-radius:0}'
        '.yt{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;margin:24px 0;border:1px solid var(--line)}.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}'
        '.svc-card{display:block;margin:44px 0 0;max-width:720px}.svc-card .pl{transition:border-color .2s}.svc-card:hover .pl{border-color:rgba(255,49,49,.6)}.svc-card .pl p{color:var(--muted);margin:0 0 12px}.svc-card .go{color:var(--text)}'
-       '.posts{display:grid;gap:16px}.posts a.pl{display:block}.posts a.pl:hover{border-color:rgba(255,49,49,.6)}.posts .pmeta{margin:0 0 10px}.posts h2{font-size:22px;margin:0 0 10px;max-width:none}.posts p{color:var(--muted);margin:0}'
+       '.posts{display:grid;gap:16px}.posts a.pl{display:block}.posts a.pl:hover{border-color:rgba(255,49,49,.6)}.posts .pmeta{margin:0 0 10px}.posts h2{font-size:22px;margin:0 0 10px;max-width:none}.posts p{color:var(--muted);margin:0}.posts a[hidden]{display:none!important}.posts a.pic{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);padding:0;overflow:hidden;align-items:center}.posts a.pic>img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:16/9}.posts a.pic>div{padding:24px 30px}@media (max-width:760px){.posts a.pic{grid-template-columns:minmax(0,1fr)}.posts a.pic>div{padding:22px}}'
        '.au{display:flex;gap:36px;align-items:flex-start}.au img{width:300px;height:auto;border-radius:24px;object-fit:cover;flex:none;border:1px solid var(--line)}.au .post>p:first-child{margin-top:0}'
        '.post ul.links{padding:0}.links{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}.links a{display:inline-block;padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:var(--text);font-size:14px}'
        '@media (max-width:600px){.au{flex-direction:column;gap:24px}.au img{width:100%}.post p,.post li{font-size:16px}}')
@@ -263,9 +263,12 @@ def video_parts(url, videos, rep_name):
     return nodes, embeds
 
 
+def topic_url(k, pages): return '/blog/tema/%s/' % k if k in pages else '/blog/#' + k
+
+
 def topic_label(p, pages, link=True):
     n = TOPICS[p['topic']][0]
-    return '<a class="tp" href="/blog/tema/%s/">%s</a>' % (p['topic'], n) if link and p['topic'] in pages else '<span class="tp">%s</span>' % n
+    return '<a class="tp" href="%s">%s</a>' % (topic_url(p['topic'], pages), n) if link else '<span class="tp">%s</span>' % n
 
 
 def build_post(p, authors, pages):
@@ -317,39 +320,65 @@ def build_post(p, authors, pages):
 def card_list(posts, authors):
     out = []
     for p in posts:
-        out.append('\n    <a class="pl" href="/blog/%s/"><span class="pmeta">%s<span>%s</span><span>%s</span></span><h2>%s</h2><p>%s</p></a>'
-                   % (p['slug'], topic_label(p, (), False), fdate(p['date']), esc(authors[p['author']]['name']), nb(esc(p['title'])), nb(esc(p['description']))))
+        pic = '<img src="%s" alt="%s" width="1200" height="675" loading="lazy">' % (esc(p['cover']), esc(p['cover_alt'])) if p.get('cover') else ''
+        out.append('\n    <a class="pl%s" data-t="%s" href="/blog/%s/">%s<div><span class="pmeta">%s<span>%s</span><span>%s</span></span><h2>%s</h2><p>%s</p></div></a>'
+                   % (' pic' if pic else '', p['topic'], p['slug'], pic, topic_label(p, (), False), fdate(p['date']), esc(authors[p['author']]['name']), nb(esc(p['title'])), nb(esc(p['description']))))
     return '<div class="posts">' + ''.join(out) + '\n  </div>'
 
 
-def topic_nav(pages, cur=None):
-    if not pages: return ''
-    items = [('/blog/', 'Todos', cur is None)] + [('/blog/tema/%s/' % k, TOPICS[k][0], k == cur) for k in TOPICS if k in pages]
-    return '<nav class="topics" aria-label="Temas">' + ''.join('<a href="%s"%s>%s</a>' % (u, ' aria-current="page"' if c else '', n) for u, n, c in items) + '</nav>\n  '
+def topic_nav(posts, pages, cur=None):
+    """Topics that have articles. Small topics filter the list in place, big ones have their own page."""
+    ks = [k for k in TOPICS if any(p['topic'] == k for p in posts)]
+    a = lambda u, n, k: '<a href="%s" data-f="%s"%s>%s</a>' % (u, k, ' aria-current="true"' if k == (cur or '') else '', n)
+    return '<nav class="topics" aria-label="Temas">' + a('/blog/', BLOG['all'], '') + ''.join(a(topic_url(k, pages), TOPICS[k][0], k) for k in ks) + '</nav>\n  '
+
+
+FILTER_JS = """<script>(function(){var n=document.querySelectorAll('.topics a'),c=document.querySelectorAll('.posts a[data-t]');
+function f(){var t=location.hash.slice(1),ok=[].some.call(n,function(a){return a.dataset.f===t});if(!ok)t='';
+c.forEach(function(x){x.hidden=!!t&&x.dataset.t!==t});n.forEach(function(a){a.dataset.f===t?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')})}
+n.forEach(function(a){if(a.dataset.f&&a.getAttribute('href').indexOf('#')<0)return;a.addEventListener('click',function(e){e.preventDefault();history.replaceState(null,'',a.dataset.f?'#'+a.dataset.f:location.pathname);f()})});
+addEventListener('hashchange',f);f()})()</script>"""
 
 
 def build_topic(k, posts, authors, pages):
     n, h1, d = TOPICS[k]; path = '/blog/tema/%s/' % k; url = BASE + path; t = h1 + ' | Dzencamera'
     mine = [p for p in posts if p['topic'] == k]
     s = hero(shell(t, d, url), [('Inicio', '/'), ('Blog', '/blog/')], h1, '', esc(d))
-    s = body_swap(s, '<section style="padding-top:56px">\n  ' + topic_nav(pages, k) + card_list(mine, authors) + '\n</section>', CSS, 'blog-tema-' + k)
+    s = body_swap(s, '<section style="padding-top:56px">\n  ' + topic_nav(posts, pages, k) + card_list(mine, authors) + '\n</section>', CSS, 'blog-tema-' + k)
     return set_graph(s, [{'@type': 'CollectionPage', '@id': url + '#webpage', 'url': url, 'name': t, 'description': d, 'inLanguage': 'es',
         'isPartOf': {'@id': BASE + '/#website'}, 'breadcrumb': {'@id': url + '#breadcrumb'}, 'hasPart': [{'@id': BASE + '/blog/%s/#article' % p['slug']} for p in mine]},
         bc(url, [('Inicio', '/'), ('Blog', '/blog/'), (n, path)])])
 
 
+# Texts of the blog home page.
+BLOG = {'title': 'Blog sobre video, contenido y redes | Dzencamera', 'all': 'Todos', 'h1': 'Cómo hacer videos que den ganas de ver hasta el final',
+        'sub': 'el blog de Dzencamera sobre contenido, videos publicitarios y rodajes', 'kick': 'Artículos', 'h2': 'Artículos por tema',
+        'desc': 'Cómo hacer videos que la gente quiera ver: ideas, contenido viral, videos publicitarios, eventos y rodajes. El blog de una productora de Buenos Aires.',
+        'lead': 'Te contamos cómo encontrar una idea, filmarla y lograr que la vean. Por qué algunos videos se comparten y otros no, cómo es un rodaje por dentro y qué le sirve a un negocio. En criollo y con ejemplos de nuestro trabajo.',
+        'faq': [
+            {'question': '¿Para quién es este blog?', 'answer': 'Para dueños de negocios, gente de marketing, creadores de contenido y cualquiera que quiera hacer mejores videos. No hace falta saber de filmación: si aparece un término raro, lo explicamos.'},
+            {'question': '¿Quién escribe los artículos?', 'answer': 'El equipo de Dzencamera. Cada artículo lleva la firma de su autor, y en su página podés ver su experiencia y sus proyectos.'},
+            {'question': '¿Por qué no publican precios?', 'answer': 'Porque el costo depende del objetivo, la idea y los días de rodaje. Te explicamos de qué se compone el presupuesto y, si querés, cotizamos tu proyecto.'},
+            {'question': '¿Puedo proponer un tema o hacer una pregunta?', 'answer': 'Sí. Escribinos por WhatsApp y contanos qué te gustaría saber sobre videos y contenido. Te respondemos, y si la pregunta da para más, la convertimos en un artículo.'},
+        ]}
+
+
 def build_index(posts, authors, pages):
-    url = BASE + '/blog/'; t = 'Blog de producción audiovisual | Dzencamera'
-    d = 'Artículos sobre video para negocios en Buenos Aires: publicidad, gastronomía, eventos y streaming. Precios, procesos y consejos de quienes filman.'
+    url = BASE + '/blog/'; t, d, faq = BLOG['title'], BLOG['desc'], BLOG['faq']
     s = shell(t, d, url)
-    s = hero(s, [('Inicio', '/'), ('Blog', None)], 'Blog', 'sobre video para negocios en Buenos&nbsp;Aires', esc('Precios, procesos y consejos: lo que conviene saber antes de filmar un video para tu negocio.'))
-    content = '<section style="padding-top:56px">\n  ' + topic_nav(pages) + card_list(posts, authors) + '\n</section>'
+    s = hero(s, [('Inicio', '/'), ('Blog', None)], BLOG['h1'], nb(esc(BLOG['sub'])), esc(BLOG['lead']))
+    content = ('<section style="padding-top:56px">\n  <span class="kicker mono"><span class="rec"><i></i>01</span> · %s</span>\n  <h2>%s</h2>\n  ' % (BLOG['kick'], nb(esc(BLOG['h2'])))
+               + topic_nav(posts, pages) + card_list(posts, authors) + '\n</section>' + FILTER_JS + ('\n\n' + faq_html(faq, '02') if faq else ''))
     s = body_swap(s, content, CSS, 'blog')
+    items = [{'@type': 'BlogPosting', '@id': BASE + '/blog/%s/#article' % p['slug'], 'url': BASE + '/blog/%s/' % p['slug'], 'headline': p['title'], 'datePublished': iso(p['date']), 'dateModified': iso(p['updated']),
+              'image': BASE + (p.get('cover') or '/og.jpg'), 'articleSection': TOPICS[p['topic']][0], 'author': {'@id': authors[p['author']]['person_id']}} for p in posts]
     nodes = [{'@type': 'Blog', '@id': url + '#blog', 'url': url, 'name': 'Blog de Dzencamera', 'description': d, 'inLanguage': 'es', 'publisher': {'@id': BASE + '/#organization'},
-              'isPartOf': {'@id': BASE + '/#website'}, 'blogPost': [{'@id': BASE + '/blog/%s/#article' % p['slug']} for p in posts]},
+              'isPartOf': {'@id': BASE + '/#website'}, 'blogPost': items},
              {'@type': 'CollectionPage', '@id': url + '#webpage', 'url': url, 'name': t, 'description': d, 'inLanguage': 'es', 'isPartOf': {'@id': BASE + '/#website'},
               'breadcrumb': {'@id': url + '#breadcrumb'}, 'mainEntity': {'@id': url + '#blog'}},
              bc(url, [('Inicio', '/'), ('Blog', '/blog/')])]
+    if faq: nodes.append({'@type': 'FAQPage', '@id': url + '#faq', 'url': url, 'inLanguage': 'es', 'isPartOf': {'@id': url + '#webpage'},
+                          'mainEntity': [{'@type': 'Question', 'name': q['question'], 'acceptedAnswer': {'@type': 'Answer', 'text': re.sub(r'<[^>]+>', '', md(q['answer'])).strip()}} for q in faq]})
     return set_graph(s, nodes)
 
 

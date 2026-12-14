@@ -29,11 +29,11 @@ content:
         required: true
         options:
           values:
-            - { value: publicidad, label: Publicidad }
-            - { value: gastronomia, label: Gastronomía }
-            - { value: eventos, label: Eventos }
+            - { value: videos-publicitarios, label: Videos publicitarios }
+            - { value: redes, label: Redes y contenido viral }
+            - { value: eventos, label: Eventos y streaming }
+            - { value: produccion, label: Cómo se hace un video }
             - { value: marketing, label: Marketing }
-            - { value: produccion, label: Producción }
       - { name: service, label: Servicio relacionado, type: select, required: true, options: { values: [gastronomia, eventos, publicidad] } }
       - { name: draft, label: "Borrador (no se publica)", type: boolean, default: true }
       - { name: cover, label: Portada (1200×675), type: image }

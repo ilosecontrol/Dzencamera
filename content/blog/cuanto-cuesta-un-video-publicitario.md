@@ -5,7 +5,7 @@ description: "Qué hace subir o bajar el precio de un video publicitario en Buen
 date: 2026-12-14
 updated: 2026-12-14
 author: kirill-dolgov
-topic: publicidad
+topic: videos-publicitarios
 service: publicidad
 draft: false
 cover: "/img/blog/cuanto-cuesta-un-video-publicitario.jpg"
