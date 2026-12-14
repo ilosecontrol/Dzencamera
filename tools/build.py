@@ -54,6 +54,7 @@ def nb(t):
 
 def esc(t): return html.escape(str(t or ''), quote=True)
 def fdate(d): return '%d&nbsp;de&nbsp;%s de&nbsp;%d' % (d.day, MONTHS[d.month - 1], d.year)
+def iso(d): return d.isoformat() + 'T00:00:00-03:00'  # Buenos Aires time, Google asks for a time zone
 def truthy(v): return v is True or str(v).strip().lower() in ('true', 'yes', '1', 'si', 'sí')
 
 
@@ -252,7 +253,7 @@ def video_parts(url, videos, rep_name):
     for v in videos or []:
         vid = YT.search(v['url']).group(1)
         n = {'@type': 'VideoObject', '@id': url + '#video-' + vid, 'name': v['title'], 'description': v.get('description') or v['title'],
-             'thumbnailUrl': 'https://i.ytimg.com/vi/%s/hqdefault.jpg' % vid, 'uploadDate': to_date(v['upload_date']).isoformat(),
+             'thumbnailUrl': 'https://i.ytimg.com/vi/%s/hqdefault.jpg' % vid, 'uploadDate': iso(to_date(v['upload_date'])),
              'contentUrl': 'https://www.youtube.com/watch?v=' + vid, 'embedUrl': 'https://www.youtube.com/embed/' + vid,
              'publisher': {'@id': BASE + '/#organization'}}
         if v.get('duration'):
@@ -296,7 +297,7 @@ def build_post(p, authors, pages):
     s = body_swap(s, content, CSS, 'blog-' + p['slug'])
     org = {'@id': BASE + '/#organization'}
     post = {'@type': 'BlogPosting', '@id': url + '#article', 'headline': p['title'], 'description': p['description'], 'inLanguage': 'es', 'articleSection': TOPICS[p['topic']][0],
-            'datePublished': p['date'].isoformat(), 'dateModified': p['updated'].isoformat(), 'author': {'@id': a['person_id']},
+            'datePublished': iso(p['date']), 'dateModified': iso(p['updated']), 'author': {'@id': a['person_id']},
             'publisher': org, 'mainEntityOfPage': {'@id': url + '#webpage'}, 'isPartOf': {'@id': BASE + '/blog/#blog'},
             'image': (BASE + p['cover']) if p.get('cover') else BASE + '/og.jpg', 'wordCount': p['words'],
             'about': {'@id': BASE + svc[0] + '#service'}}
@@ -306,7 +307,11 @@ def build_post(p, authors, pages):
              post, bc(url, [('Inicio', '/'), ('Blog', '/blog/'), (p['title'], '/blog/%s/' % p['slug'])]),
              {'@type': 'FAQPage', '@id': url + '#faq', 'url': url, 'inLanguage': 'es', 'isPartOf': {'@id': url + '#webpage'},
               'mainEntity': [{'@type': 'Question', 'name': q['question'], 'acceptedAnswer': {'@type': 'Answer', 'text': re.sub(r'<[^>]+>', '', md(q['answer'])).strip()}} for q in p['faq']]}] + vnodes
-    return set_graph(s, nodes)
+    s = set_graph(s, nodes)
+    m = re.search(r'<script type="application/ld\+json">(.*?)</script>', s, re.S); data = json.loads(m.group(1))
+    for n in data['@graph']:  # the article author points to the author page
+        if n.get('@id') == a['person_id']: n['url'] = BASE + aurl
+    return s[:m.start(1)] + json.dumps(data, ensure_ascii=False, indent=2) + s[m.end(1):]
 
 
 def card_list(posts, authors):
@@ -401,7 +406,7 @@ def build_author(a, posts):
     s = body_swap(s, '\n\n'.join(parts), CSS + AUTHOR_CSS, 'autor')
     person = {'@id': a['person_id']}
     nodes = [{'@type': 'ProfilePage', '@id': url + '#webpage', 'url': url, 'name': t, 'description': d, 'inLanguage': 'es', 'isPartOf': {'@id': BASE + '/#website'},
-              'breadcrumb': {'@id': url + '#breadcrumb'}, 'mainEntity': person, **({'dateModified': to_date(a['updated']).isoformat()} if a.get('updated') else {})}, bc(url, [(T['home'], '/'), ('Blog', '/blog/'), (a['name'], '/autor/%s/' % a['slug'])])]
+              'breadcrumb': {'@id': url + '#breadcrumb'}, 'mainEntity': person, **({'dateModified': iso(to_date(a['updated']))} if a.get('updated') else {})}, bc(url, [(T['home'], '/'), ('Blog', '/blog/'), (a['name'], '/autor/%s/' % a['slug'])])]
     if faq: nodes.append({'@type': 'FAQPage', '@id': url + '#faq', 'url': url, 'inLanguage': 'es', 'isPartOf': {'@id': url + '#webpage'},
               'mainEntity': [{'@type': 'Question', 'name': q['question'], 'acceptedAnswer': {'@type': 'Answer', 'text': q['answer']}} for q in faq]})
     s = set_graph(s, nodes)
