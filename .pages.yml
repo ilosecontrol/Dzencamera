@@ -1,0 +1,131 @@
+# Pages CMS: https://pagescms.org/docs/configuration/
+media:
+  input: img/blog
+  output: /img/blog
+  rename: safe
+  maxsize: 2MB
+  categories: [image]
+content:
+  - name: blog
+    label: Artículos del blog
+    type: collection
+    path: content/blog
+    filename: "{fields.slug}.md"
+    view:
+      fields: [title, topic, date, draft]
+      primary: title
+      sort: [date]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: "Título (25–65 caracteres)", type: string, required: true }
+      - { name: slug, label: "Dirección (solo a-z, 0-9 y guiones)", type: string, required: true, pattern: { regex: "^[a-z0-9]+(-[a-z0-9]+)*$", message: "Solo letras a-z, números y guiones: precio-de-un-video" } }
+      - { name: description, label: "Descripción para Google (70–160 caracteres)", type: text, required: true }
+      - { name: date, label: Fecha de publicación, type: date, required: true }
+      - { name: updated, label: Fecha de actualización, type: date }
+      - { name: author, label: Autor, type: select, required: true, options: { values: [kirill-dolgov] } }
+      - name: topic
+        label: Tema principal
+        type: select
+        required: true
+        options:
+          values:
+            - { value: publicidad, label: Publicidad }
+            - { value: gastronomia, label: Gastronomía }
+            - { value: eventos, label: Eventos }
+            - { value: marketing, label: Marketing }
+            - { value: produccion, label: Producción }
+      - { name: service, label: Servicio relacionado, type: select, required: true, options: { values: [gastronomia, eventos, publicidad] } }
+      - { name: draft, label: "Borrador (no se publica)", type: boolean, default: true }
+      - { name: cover, label: Portada (1200×675), type: image }
+      - { name: cover_alt, label: Texto alternativo de la portada, type: string }
+      - { name: summary, label: "En resumen (2–3 frases con la respuesta)", type: text, required: true }
+      - name: videos
+        label: Videos de YouTube
+        type: object
+        list: true
+        fields:
+          - { name: url, label: Link de YouTube, type: string, required: true }
+          - { name: title, label: Título del video, type: string, required: true }
+          - { name: upload_date, label: Fecha de subida a YouTube, type: date, required: true }
+          - { name: duration, label: "Duración (mm:ss)", type: string, pattern: { regex: "^\\d{1,3}:\\d{2}$", message: "Formato mm:ss, por ejemplo 1:25" } }
+      - name: faq
+        label: Preguntas frecuentes (mínimo 3)
+        type: object
+        list: { min: 3, collapsible: { summary: "{question}" } }
+        fields:
+          - { name: question, label: Pregunta, type: string, required: true }
+          - { name: answer, label: Respuesta, type: text, required: true }
+      - { name: body, label: Texto, type: rich-text, options: { format: markdown } }
+  - name: autores
+    label: Autores
+    type: collection
+    path: content/autores
+    filename: "{primary}.md"
+    fields:
+      - { name: name, label: Nombre, type: string, required: true }
+      - { name: job_title, label: Cargo, type: string, required: true }
+      - { name: person_id, label: "ID de la persona (no cambiar)", type: string, required: true, readonly: true }
+      - { name: description, label: Descripción corta para Google, type: text }
+      - { name: photo, label: Foto, type: image }
+      - name: links
+        label: Perfiles públicos
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Nombre, type: string }
+          - { name: url, label: Link, type: string }
+      - { name: updated, label: Fecha de actualización, type: date }
+      - { name: autora, label: "Autora (texto en femenino)", type: boolean, default: false }
+      - { name: languages, label: Idiomas, type: string, list: true }
+      - { name: language_codes, label: "Códigos de idioma (es, en, ru)", type: string, list: true }
+      - name: contact
+        label: Botón de contacto
+        type: object
+        fields:
+          - { name: label, label: Texto, type: string }
+          - { name: url, label: Link, type: string }
+      - name: experience
+        label: Experiencia
+        type: object
+        list: { collapsible: { summary: "{company}" } }
+        fields:
+          - { name: company, label: Empresa, type: string, required: true }
+          - { name: url, label: Link, type: string }
+          - { name: role, label: Cargo, type: string }
+          - { name: period, label: Años, type: string }
+          - { name: text, label: "Qué hizo (1–2 frases)", type: text, required: true }
+      - name: results
+        label: Resultados
+        type: object
+        list: { collapsible: { summary: "{value} {label}" } }
+        fields:
+          - { name: value, label: Número, type: string, required: true }
+          - { name: label, label: Explicación, type: string, required: true }
+          - { name: company, label: Empresa, type: string }
+      - name: projects
+        label: Proyectos
+        type: object
+        list: { collapsible: { summary: "{name}" } }
+        fields:
+          - { name: name, label: Nombre, type: string, required: true }
+          - { name: text, label: Descripción, type: text, required: true }
+          - name: links
+            label: Links
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Texto, type: string }
+              - { name: url, label: Link, type: string }
+      - { name: strengths, label: Fortalezas, type: string, list: true }
+      - { name: topics, label: Sobre qué escribe, type: string, list: true }
+      - { name: knows_about, label: "Áreas de conocimiento (para Google)", type: string, list: true }
+      - name: education
+        label: Formación
+        type: object
+        list: { collapsible: { summary: "{name}" } }
+        fields:
+          - { name: name, label: Institución, type: string, required: true }
+          - { name: text, label: Carrera o curso, type: string }
+          - { name: year, label: Año, type: string }
+      - { name: publish, label: Publicar la página, type: boolean, default: true }
+      - { name: body, label: Biografía, type: rich-text, options: { format: markdown } }
