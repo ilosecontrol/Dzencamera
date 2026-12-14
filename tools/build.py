@@ -242,7 +242,7 @@ CSS = ('.crumbs{position:relative;z-index:2;font-family:"JetBrains Mono",ui-mono
        '.cover{margin:0 0 8px;border-radius:24px;overflow:hidden;border:1px solid var(--line)}.cover img{display:block;width:100%;height:auto}.post .cover{margin:0 0 28px}.post .cover img{margin:0;border-radius:0}'
        '.yt{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;margin:24px 0;border:1px solid var(--line)}.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}'
        '.svc-card{display:block;margin:44px 0 0;max-width:720px}.svc-card .pl{transition:border-color .2s}.svc-card:hover .pl{border-color:rgba(255,49,49,.6)}.svc-card .pl p{color:var(--muted);margin:0 0 12px}.svc-card .go{color:var(--text)}'
-       '.posts{display:grid;gap:16px}.posts a.pl{display:block}.posts a.pl:hover{border-color:rgba(255,49,49,.6)}.posts .pmeta{margin:0 0 10px}.posts h2{font-size:22px;margin:0 0 10px;max-width:none}.posts p{color:var(--muted);margin:0}.posts a[hidden]{display:none!important}.posts a.pic{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);padding:0;overflow:hidden;align-items:center}.posts a.pic>img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:16/9}.posts a.pic>div{padding:24px 30px}@media (max-width:760px){.posts a.pic{grid-template-columns:minmax(0,1fr)}.posts a.pic>div{padding:22px}}'
+       '.posts{display:grid;gap:16px}.posts a.pl{display:block}.posts a.pl:hover{border-color:rgba(255,49,49,.6)}.posts .pmeta{margin:0 0 10px}.posts h2{font-size:22px;margin:0 0 10px;max-width:none}.posts p{color:var(--muted);margin:0}.posts a[hidden]{display:none!important}.posts a.pic{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;padding:18px 30px 18px 18px;align-items:center}.posts a.pic>img{display:block;width:100%;height:auto;border-radius:16px}@media (max-width:760px){.posts a.pic{grid-template-columns:minmax(0,1fr);gap:0;padding:0;overflow:hidden}.posts a.pic>img{border-radius:0}.posts a.pic>div{padding:22px}}'
        '.au{display:flex;gap:36px;align-items:flex-start}.au img{width:300px;height:auto;border-radius:24px;object-fit:cover;flex:none;border:1px solid var(--line)}.au .post>p:first-child{margin-top:0}'
        '.post ul.links{padding:0}.links{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}.links a{display:inline-block;padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:var(--text);font-size:14px}'
        '@media (max-width:600px){.au{flex-direction:column;gap:24px}.au img{width:100%}.post p,.post li{font-size:16px}}')
@@ -468,6 +468,36 @@ def write(out, rel, s):
     open(p, 'w', encoding='utf-8').write(s)
 
 
+def webp(out):
+    """Images in <img> are served as WebP: JPG and PNG files uploaded in the admin are converted here.
+    Link previews (og:image) and the markup keep JPG, because some apps do not show WebP previews."""
+    from PIL import Image, ImageOps
+    local = lambda u: os.path.join(out, u.lstrip('/'))
+
+    def to(u, ext, **kw):
+        new = os.path.splitext(u)[0] + ext
+        if not os.path.exists(local(new)):
+            im = ImageOps.exif_transpose(Image.open(local(u)))
+            im = im.convert('RGBA' if ext == '.webp' and (im.mode in ('RGBA', 'LA') or 'transparency' in im.info) else 'RGB')
+            if im.width > 1600: im = im.resize((1600, round(im.height * 1600 / im.width)), Image.LANCZOS)
+            im.save(local(new), **kw)
+        return new
+
+    def img(m):
+        return m.group(1) + to(m.group(2), '.webp', quality=82, method=6) if os.path.exists(local(m.group(2))) else m.group(0)
+
+    def og(m):
+        return m.group(1) + to(m.group(2), '.jpg', quality=88) if os.path.exists(local(m.group(2))) else m.group(0)
+
+    for d, _, files in os.walk(out):
+        for fn in files:
+            if not fn.endswith('.html'): continue
+            p = os.path.join(d, fn); s = open(p, encoding='utf-8').read()
+            s2 = re.sub(r'(<img\b[^>]*?\ssrc=")(/[^"/][^"]*\.(?:jpe?g|png))(?=")', img, s, flags=re.I)
+            s2 = re.sub(r'(<meta (?:property|name)="(?:og|twitter):image" content="' + re.escape(BASE) + r')(/[^"]+\.webp)(?=")', og, s2)
+            if s2 != s: open(p, 'w', encoding='utf-8').write(s2)
+
+
 def sitemap(out, entries):
     p = os.path.join(out, 'sitemap.xml'); s = open(p, encoding='utf-8').read()
     add = ''.join('  <url>\n    <loc>%s</loc>\n    <lastmod>%s</lastmod>\n  </url>\n' % (u, d) for u, d in entries)
@@ -503,6 +533,7 @@ def main():
             mine = [p for p in posts if p['author'] == au['slug']]
             entries.append((BASE + '/autor/%s/' % au['slug'], to_date(au['updated']).isoformat() if au.get('updated') else new(mine or posts)))
         add_menu(out)
+    webp(out)
     sitemap(out, entries)
     if a.preview:
         for d, _, files in os.walk(out):
