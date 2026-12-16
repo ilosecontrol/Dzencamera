@@ -222,7 +222,8 @@ def bc(url, items):
 
 def faq_html(faq, kick):
     items = ''.join('\n    <details><summary>%s</summary>%s</details>' % (nb(esc(q['question'])), nb(md(q['answer']))) for q in faq)
-    return '<section id="faq">\n  <span class="kicker mono"><span class="rec"><i></i>%s</span> · Preguntas</span>\n  <h2>Preguntas frecuentes</h2>\n  <div class="faq">%s\n  </div>\n</section>' % (kick, items)
+    kicker = '\n  <span class="kicker mono"><span class="rec"><i></i>%s</span> · Preguntas</span>' % kick if kick else ''  # articles: no label, only the heading
+    return '<section id="faq">%s\n  <h2>Preguntas frecuentes</h2>\n  <div class="faq">%s\n  </div>\n</section>' % (kicker, items)
 
 
 CSS = ('.crumbs{position:relative;z-index:2;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12px;letter-spacing:.08em;color:var(--dim);margin:0 0 14px}.crumbs a{color:var(--muted)}.crumbs a:hover{color:var(--text)}.crumbs span{margin:0 8px}'
@@ -296,7 +297,7 @@ def build_post(p, authors, pages):
         cover = '<figure class="cover"><img src="%s" alt="%s" width="1200" height="675"></figure>\n' % (esc(p['cover']), esc(p['cover_alt']))
     card = ('<a class="svc-card" href="%s"><div class="pl"><span class="tag mono"><b>●</b> Servicio</span><h3>%s</h3><p>%s</p><span class="go">Ver el servicio&nbsp;→</span></div></a>'
             % (svc[0], nb(esc(svc[1])), nb(esc(svc[2]))))
-    content = ('<section class="post-wrap" style="padding-top:56px">\n<article class="post">\n' + cover + nb(body) + rest + '\n</article>\n' + card + '\n</section>\n\n' + faq_html(p['faq'], '01'))
+    content = ('<section class="post-wrap" style="padding-top:56px">\n<article class="post">\n' + cover + nb(body) + rest + '\n</article>\n' + card + '\n</section>\n\n' + faq_html(p['faq'], None))
     s = body_swap(s, content, CSS, 'blog-' + p['slug'])
     org = {'@id': BASE + '/#organization'}
     post = {'@type': 'BlogPosting', '@id': url + '#article', 'headline': p['title'], 'description': p['description'], 'inLanguage': 'es', 'articleSection': TOPICS[p['topic']][0],
