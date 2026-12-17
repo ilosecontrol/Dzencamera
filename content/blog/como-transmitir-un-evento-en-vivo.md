@@ -9,7 +9,7 @@ topic: eventos
 service: eventos
 draft: false
 cover: "/img/blog/como-transmitir-un-evento-en-vivo.jpg"
-cover_alt: "Cinta de película con el monitor de una cámara durante un stream en vivo y el set de la transmisión. Al lado, la pregunta ¿Cómo transmitir un evento en vivo?"
+cover_alt: "Pantalla de una cámara durante un stream en vivo, con tres creadores de contenido en cuadro. Al lado, la pregunta ¿Cómo transmitir un evento en vivo?"
 summary: "Para transmitir un evento en vivo necesitás un switcher, cámaras, sonido e internet estable por cable. Una productora de streaming arma todo eso en un solo sistema y se encarga de que la transmisión no se corte. Acá vemos de qué partes se compone un stream, qué plataforma elegir y qué es lo que más seguido rompe una transmisión."
 videos:
   - url: "https://youtube.com/shorts/nWCZha9JZYM"
